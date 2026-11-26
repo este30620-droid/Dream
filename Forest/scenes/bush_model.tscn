@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c1hlixb8jvyw2"]
+
+[ext_resource type="PackedScene" uid="uid://c220blwptyt43" path="res://Forest/models/bush_model.glb" id="1_dvmkd"]
+[ext_resource type="Texture2D" uid="uid://lugycrh4kdkq" path="res://Forest/atlas.png" id="2_1le7i"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tqv4i"]
+albedo_texture = ExtResource("2_1le7i")
+
+[node name="bush_model" unique_id=1093500239 instance=ExtResource("1_dvmkd")]
+
+[node name="bush" parent="." index="0" unique_id=1665275793]
+material_override = SubResource("StandardMaterial3D_tqv4i")

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b0tcn8d7jynkb"]
+
+[ext_resource type="PackedScene" uid="uid://b45bq7q60qiyi" path="res://Forest/models/campfire_model.glb" id="1_xakfp"]
+[ext_resource type="Texture2D" uid="uid://lugycrh4kdkq" path="res://Forest/atlas.png" id="2_xove8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8vyfw"]
+albedo_texture = ExtResource("2_xove8")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nephh"]
+albedo_texture = ExtResource("2_xove8")
+
+[node name="campfire_model" unique_id=1542210760 instance=ExtResource("1_xakfp")]
+
+[node name="campfire" parent="." index="0" unique_id=478781405]
+material_override = SubResource("StandardMaterial3D_8vyfw")
+
+[node name="campfire_flames" parent="campfire" index="0" unique_id=1864780115]
+transform = Transform3D(0.9794262, 0, -0.20180273, 0, 1, 0, 0.20180273, 0, 0.9794262, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_nephh")

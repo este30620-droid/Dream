@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://extpvrobhybh"]
+
+[ext_resource type="PackedScene" uid="uid://d3tild6li50ys" path="res://Forest/models/boulder_model.glb" id="1_xtpsp"]
+[ext_resource type="Texture2D" uid="uid://lugycrh4kdkq" path="res://Forest/atlas.png" id="2_sdfhk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_noahj"]
+albedo_texture = ExtResource("2_sdfhk")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_5nt5j"]
+points = PackedVector3Array(0.16059828, 0.44754314, -0.47633436, 0.13861436, 0.20046784, -0.4112807, -0.30009863, 0.17419885, -0.46015027, -0.22822797, 0.422009, -0.350035, 0.100565135, 0.6666044, -0.29830942, 0.5762401, 0.4648109, -0.2715475, 0.5470087, 0.17272927, -0.25779632, 0.087640524, 0.008134842, -0.26022923, -0.15768602, 0.0017053634, -0.24171801, -0.30505106, 0.009328887, -0.07437667, -0.54590833, 0.1857719, -0.13308367, -0.4268084, 0.4159469, -0.104100406, -0.38586023, 0.7399922, 0.18171266, -0.1378763, 0.5888078, -0.21135962, 0.46692425, 0.7830697, 0.113803, -0.006093323, 0.8064913, -0.0092172325, 0.63518614, 0.46527016, 0.15473917, 0.58735293, 0.17594402, 0.14310357, 0.31279498, -0.029707186, -0.14746952, -0.0054893494, -0.13055801, -0.0083709955, -0.47150105, 0.19238509, 0.22212002, -0.10514194, -0.052485883, 0.31150267, -0.5988148, 0.47068924, 0.2820963, -0.20394897, 0.48318082, 0.60429716, 0.23959559, 0.79124427, 0.36745945, 0.3073594, 0.45920807, 0.47143957, 0.27909428, 0.18393491, 0.4280704, 0.14791524, 0.020718232, 0.22698578, 0.0053818226, -0.13184391, 0.008341968, -5.376339e-05, -0.13156836, -1.4513731e-05, -0.19682232, 0.15252237, 0.5832473)
+
+[node name="boulder_model" unique_id=1656388717 instance=ExtResource("1_xtpsp")]
+
+[node name="boulder" parent="." index="0" unique_id=936512354]
+material_override = SubResource("StandardMaterial3D_noahj")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="boulder" index="0" unique_id=1884924798]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="boulder/StaticBody3D" index="0" unique_id=1780868260]
+shape = SubResource("ConvexPolygonShape3D_5nt5j")

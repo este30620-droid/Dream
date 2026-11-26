@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://0lqjri8wom1e"]
+
+[ext_resource type="PackedScene" uid="uid://dt0a37wuau16q" path="res://Forest/models/pine_model.glb" id="1_tl53c"]
+[ext_resource type="Texture2D" uid="uid://lugycrh4kdkq" path="res://Forest/atlas.png" id="2_evd0v"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wftp2"]
+albedo_texture = ExtResource("2_evd0v")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ms3xy"]
+albedo_texture = ExtResource("2_evd0v")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_s6upm"]
+points = PackedVector3Array(-2.6775908, -1.9284384, -0.30208898, -2.2484608, -1.0418255, -1.2507244, -2.1146462, -2.1251082, -2.136991, -2.470524, -1.970011, 1.5909894, -2.2357717, 0.25171804, -0.055758238, -0.073395014, 5.8672004, -0.03689027, -0.23777938, -2.2274406, -2.2811208, -0.7707311, -2.1075199, 2.423797, -0.40216398, 0.041457415, -2.0001988, 0.8431206, -0.73562825, -2.6736777, -1.8072184, -0.8963218, 2.0920365, -1.5851552, 1.4181459, 0.8289361, 3.214871, -2.3001924, -0.8676015, -0.4563818, -0.0057115555, 2.0296676, 1.9263277, -0.8267678, 2.2775705, 1.436058, -2.0259738, -2.1280813, 1.1465108, -2.0451612, 2.68061, 2.237216, -2.0403643, 1.0815561)
+
+[node name="pine_model" unique_id=1747159594 instance=ExtResource("1_tl53c")]
+
+[node name="pine" parent="." index="0" unique_id=284328734]
+material_override = SubResource("StandardMaterial3D_wftp2")
+
+[node name="pine_crown" parent="pine" index="0" unique_id=281254228]
+material_override = SubResource("StandardMaterial3D_ms3xy")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="pine/pine_crown" index="0" unique_id=1198110505]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="pine/pine_crown/StaticBody3D" index="0" unique_id=722479080]
+shape = SubResource("ConvexPolygonShape3D_s6upm")

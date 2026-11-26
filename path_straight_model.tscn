@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cossx4a0rmqu7"]
+
+[ext_resource type="PackedScene" uid="uid://2itotb31rmsp" path="res://Forest/models/path_straight_model.glb" id="1_3wwjl"]
+[ext_resource type="Texture2D" uid="uid://lugycrh4kdkq" path="res://Forest/atlas.png" id="2_vrcvw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5cgkg"]
+albedo_texture = ExtResource("2_vrcvw")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_463hx"]
+points = PackedVector3Array(-2, -0.1, -2, -2, -0.1, 2, -2, 0.00999999, -2, 2, -0.1, -2, -2, 0.00999999, 2, 2, -0.1, 2, 2, 0.00999999, -2, 2, 0.00999999, 2)
+
+[node name="path_straight_model" unique_id=1986637245 instance=ExtResource("1_3wwjl")]
+
+[node name="path_straight" parent="." index="0" unique_id=1464201696]
+material_override = SubResource("StandardMaterial3D_5cgkg")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="path_straight" index="0" unique_id=1184726155]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="path_straight/StaticBody3D" index="0" unique_id=2017308742]
+shape = SubResource("ConvexPolygonShape3D_463hx")

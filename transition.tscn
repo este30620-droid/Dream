@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bjd7ocqswrnx8"]
+
+[ext_resource type="Script" uid="uid://cchwre8txltva" path="res://transition.gd" id="1_2gi1b"]
+
+[node name="Transition" type="CanvasLayer" unique_id=1582163779]
+layer = 100
+script = ExtResource("1_2gi1b")

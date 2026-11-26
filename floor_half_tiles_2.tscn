@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bt4h3h4hin414"]
+
+[ext_resource type="PackedScene" uid="uid://dx180042e46xg" path="res://addons/geometry/floorHalfTiles.glb" id="1_j1r1u"]
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_b4tnm"]
+points = PackedVector3Array(-2, 0.05, -2, -2, 0.05, 0, 2, 0.05, -2, 2, 0.05, 0)
+
+[node name="floorHalfTiles2" unique_id=1392033192 instance=ExtResource("1_j1r1u")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="floorHalfTiles" parent_id_path=PackedInt32Array(1678201456) index="0" unique_id=1886509801]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floorHalfTiles/StaticBody3D" index="0" unique_id=509394032]
+shape = SubResource("ConvexPolygonShape3D_b4tnm")

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d0x65eehthfb7"]
+
+[ext_resource type="PackedScene" uid="uid://7w72pnspl1hl" path="res://Forest/models/log_model.glb" id="1_euund"]
+[ext_resource type="Texture2D" uid="uid://lugycrh4kdkq" path="res://Forest/atlas.png" id="2_3wwbt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uvvd7"]
+albedo_texture = ExtResource("2_3wwbt")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_fwu0x"]
+points = PackedVector3Array(-1.5, 0.451, -4.5225024e-05, -1.5, 0.3833009, -0.16334613, -1.5, 0.3833009, 0.1633009, 1.5, 0.36774412, 0.14774412, 1.5, 0.4289763, -4.5225024e-05, 1.5, 0.36774412, -0.14778936, -1.5, 0.21995479, -0.231, 1.5, 0.21995479, -0.20902154, -1.5, 0.21995479, 0.231, 1.5, 0.21995479, 0.2089763, -1.5, 0.05665388, -0.16334613, 1.5, 0.07221065, -0.14778936, -1.5, 0.05665388, 0.1633009, 1.5, 0.07221065, 0.14774412, -1.5, -0.011, -4.5225024e-05, 1.5, 0.010978466, -4.5225024e-05)
+
+[node name="log_model" unique_id=1348913507 instance=ExtResource("1_euund")]
+
+[node name="log" parent="." index="0" unique_id=1012833965]
+material_override = SubResource("StandardMaterial3D_uvvd7")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="log" index="0" unique_id=182068747]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="log/StaticBody3D" index="0" unique_id=198585647]
+shape = SubResource("ConvexPolygonShape3D_fwu0x")

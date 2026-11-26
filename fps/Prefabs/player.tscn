@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://dwoj4r37lltp3"]
+
+[ext_resource type="Script" uid="uid://ppv63rureepr" path="res://fps/scripits/PlayerControler.gd" id="1_tlayc"]
+[ext_resource type="Script" uid="uid://gs0br37ng2r8" path="res://fps/Prefabs/faisceau.gd" id="4_n3bof"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_klvlo"]
+radius = 0.23388672
+height = 2.0567477
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_umas5"]
+radius = 0.29541016
+height = 1.7402344
+
+[node name="Player" type="CharacterBody3D" unique_id=847785220 groups=["player"]]
+script = ExtResource("1_tlayc")
+Jump_Velocity = 10.0
+
+[node name="player Collision" type="CollisionShape3D" parent="." unique_id=1087238660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9815599, 0)
+shape = SubResource("CapsuleShape3D_klvlo")
+debug_color = Color(0.4496936, 0, 0.70196074, 1)
+
+[node name="player mesh" type="MeshInstance3D" parent="." unique_id=954131328]
+visible = false
+mesh = SubResource("CapsuleMesh_umas5")
+
+[node name="head" type="Node3D" parent="." unique_id=1335382549]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.13076615, 0)
+rotation_order = 0
+
+[node name="RayCast3D" type="RayCast3D" parent="head" unique_id=564755056]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
+target_position = Vector3(0, -11, 0)
+collide_with_areas = true
+collide_with_bodies = false
+
+[node name="SpringArm3D" type="SpringArm3D" parent="head" unique_id=1982315597]
+spring_length = 0.0
+margin = 0.15
+
+[node name="Camera3D" type="Camera3D" parent="head/SpringArm3D" unique_id=271099172]
+far = 1218.28
+
+[node name="MainDroite" type="Node3D" parent="head/SpringArm3D/Camera3D" unique_id=1930704046]
+
+[node name="Faisceau" type="SpotLight3D" parent="head/SpringArm3D/Camera3D/MainDroite" unique_id=50411150]
+transform = Transform3D(1, -1.4551915e-11, 4.656613e-10, 2.1827873e-11, 1.0000001, -1.8626451e-08, -4.656613e-10, 2.0489097e-08, 1.0000001, 0.3503105, -0.28393656, -0.48329782)
+light_energy = 12.0
+light_volumetric_fog_energy = 0.0
+light_size = 1.0
+spot_range = 4096.0
+spot_angle = 65.51
+script = ExtResource("4_n3bof")
+
+[node name="MainGauche" type="Node3D" parent="head/SpringArm3D/Camera3D" unique_id=227566270]
+transform = Transform3D(-0.07, 1.3233148e-10, -5.9371814e-09, -1.3187673e-10, 0.06993844, 0.0029383, 6.4610504e-09, 0.0029383001, -0.06993838, -0.7147855, -0.10455263, -0.21200465)

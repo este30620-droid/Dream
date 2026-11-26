@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bgts6gm4gafct"]
+
+[ext_resource type="PackedScene" uid="uid://d3pc7ol7xoc0c" path="res://addons/props/tv.glb" id="1_kx5s0"]
+[ext_resource type="Texture2D" uid="uid://bnihr7jmoma0w" path="res://models/Capture.PNG" id="2_5c2ig"]
+
+[sub_resource type="Skin" id="Skin_fdikr"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nnfib"]
+albedo_texture = ExtResource("2_5c2ig")
+emission_enabled = true
+emission = Color(0.21568628, 0.30980393, 0.21568628, 1)
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_kx5s0"]
+points = PackedVector3Array(-0.2766054, 0.16232029, -0.39553434, -0.3098993, 1.1175871e-08, -0.16417709, -0.3315111, 0.02678364, -0.08880147, -0.2766054, 0.3722559, -0.39553434, 0.27647558, 0.16232029, -0.39553434, -0.3098993, 1.1175871e-08, 0.16411656, 0.30983433, 1.1175871e-08, -0.16417709, -0.3315111, 0.02678364, 0.1376741, -0.3315111, 0.5333753, -0.08880147, 0.27647558, 0.3722559, -0.39553434, 0.33151105, 0.02678364, -0.08880147, 0.30983433, 1.1175871e-08, 0.16411656, -6.490946e-05, 0.02678364, 0.19817215, -0.2962053, 0.02678364, 0.18224853, -0.3315111, 0.5333753, 0.1376741, 0.33151105, 0.5333753, -0.08880147, 0.33151105, 0.02678364, 0.1376741, 0.2961404, 0.02678364, 0.18224853, -6.490946e-05, 0.5333753, 0.19817215, -0.2962053, 0.5333753, 0.18224853, 0.33151105, 0.5333753, 0.1376741, 0.2961404, 0.5333753, 0.18224853)
+
+[node name="tv2" unique_id=803487748 instance=ExtResource("1_kx5s0")]
+
+[node name="tv" parent="." index="0" unique_id=1185154906]
+transform = Transform3D(-0.93012035, 0, 0.36725482, 0, 1, 0, -0.36725482, 0, -0.93012035, 0, 0, 0)
+skin = SubResource("Skin_fdikr")
+surface_material_override/1 = SubResource("StandardMaterial3D_nnfib")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="tv" index="0" unique_id=331585470]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="tv/StaticBody3D" index="0" unique_id=1034488486]
+shape = SubResource("ConvexPolygonShape3D_kx5s0")

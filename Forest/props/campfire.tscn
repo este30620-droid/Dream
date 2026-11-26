@@ -1,0 +1,114 @@
+[gd_scene load_steps=17 format=3]
+
+[ext_resource type="PackedScene" path="res://addons/psx_forest/models/campfire_model.glb" id="1"]
+
+[sub_resource type="BoxShape3D" id="box0"]
+size = Vector3(0.1960, 0.1410, 0.2020)
+
+[sub_resource type="BoxShape3D" id="box0_1"]
+size = Vector3(0.2120, 0.1740, 0.2120)
+
+[sub_resource type="BoxShape3D" id="box0_2"]
+size = Vector3(0.1990, 0.1500, 0.1930)
+
+[sub_resource type="BoxShape3D" id="box0_3"]
+size = Vector3(0.2190, 0.1680, 0.2290)
+
+[sub_resource type="BoxShape3D" id="box0_4"]
+size = Vector3(0.2190, 0.1890, 0.2040)
+
+[sub_resource type="BoxShape3D" id="box0_5"]
+size = Vector3(0.2140, 0.1710, 0.2360)
+
+[sub_resource type="BoxShape3D" id="box0_6"]
+size = Vector3(0.2340, 0.1720, 0.2150)
+
+[sub_resource type="BoxShape3D" id="box0_7"]
+size = Vector3(0.2370, 0.1700, 0.2060)
+
+[sub_resource type="BoxShape3D" id="box0_8"]
+size = Vector3(0.2080, 0.1950, 0.2470)
+
+[sub_resource type="BoxShape3D" id="box0_9"]
+size = Vector3(0.8150, 0.0200, 0.8280)
+
+[sub_resource type="BoxShape3D" id="box0_10"]
+size = Vector3(0.4360, 0.3360, 0.2050)
+
+[sub_resource type="BoxShape3D" id="box0_11"]
+size = Vector3(0.2050, 0.3360, 0.4360)
+
+[sub_resource type="BoxShape3D" id="box0_12"]
+size = Vector3(0.4360, 0.3360, 0.2050)
+
+[sub_resource type="BoxShape3D" id="box0_13"]
+size = Vector3(0.2050, 0.3360, 0.4360)
+
+[sub_resource type="BoxShape3D" id="box1"]
+size = Vector3(0.5600, 0.7000, 0.4852)
+
+[node name="campfire" instance=ExtResource("1")]
+
+[node name="Collision" type="StaticBody3D" parent="campfire"]
+
+[node name="Box" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5110, 0.0415, 0.0050)
+shape = SubResource("box0")
+
+[node name="Box2" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3710, 0.0480, -0.3290)
+shape = SubResource("box0_1")
+
+[node name="Box3" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0895, 0.0440, -0.4905)
+shape = SubResource("box0_2")
+
+[node name="Box4" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2425, 0.0550, -0.4455)
+shape = SubResource("box0_3")
+
+[node name="Box5" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4735, 0.0565, -0.1800)
+shape = SubResource("box0_4")
+
+[node name="Box6" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4750, 0.0455, 0.1580)
+shape = SubResource("box0_5")
+
+[node name="Box7" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2440, 0.0510, 0.4215)
+shape = SubResource("box0_6")
+
+[node name="Box8" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0935, 0.0550, 0.4870)
+shape = SubResource("box0_7")
+
+[node name="Box9" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3770, 0.0315, 0.3385)
+shape = SubResource("box0_8")
+
+[node name="Box10" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0125, 0.0100, -0.0000)
+shape = SubResource("box0_9")
+
+[node name="Box11" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2390, 0.1880, -0.0785)
+shape = SubResource("box0_10")
+
+[node name="Box12" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0785, 0.1880, -0.2390)
+shape = SubResource("box0_11")
+
+[node name="Box13" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2390, 0.1880, 0.0785)
+shape = SubResource("box0_12")
+
+[node name="Box14" type="CollisionShape3D" parent="campfire/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0785, 0.1880, 0.2390)
+shape = SubResource("box0_13")
+
+[node name="Collision" type="StaticBody3D" parent="campfire/campfire_flames"]
+
+[node name="Box" type="CollisionShape3D" parent="campfire/campfire_flames/Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0000, 0.4000, -0.0000)
+shape = SubResource("box1")

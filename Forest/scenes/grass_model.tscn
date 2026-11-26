@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bgwyl2q3kr30s"]
+
+[ext_resource type="PackedScene" uid="uid://cnb5ir7mnqacb" path="res://Forest/models/grass_model.glb" id="1_bwgdb"]
+[ext_resource type="Texture2D" uid="uid://lugycrh4kdkq" path="res://Forest/atlas.png" id="2_rft8t"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_36bis"]
+albedo_texture = ExtResource("2_rft8t")
+
+[node name="grass_model" unique_id=121876890 instance=ExtResource("1_bwgdb")]
+
+[node name="grass" parent="." index="0" unique_id=1689458789]
+material_override = SubResource("StandardMaterial3D_36bis")

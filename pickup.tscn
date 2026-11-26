@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dqfj8pqud2k7h"]
+
+[ext_resource type="Script" uid="uid://62t7kjklfxw8" path="res://pickup.gd" id="1_iqk3k"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_f4g6i"]
+radius = 0.8709379
+
+[node name="Pickup" type="Area3D" unique_id=1268171596]
+script = ExtResource("1_iqk3k")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1410017873]
+shape = SubResource("SphereShape3D_f4g6i")
+
+[node name="Visuel" type="Node3D" parent="." unique_id=561129047]
+
+[node name="Solide" type="StaticBody3D" parent="." unique_id=229435402]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Solide" unique_id=164972747]

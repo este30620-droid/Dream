@@ -1,0 +1,2107 @@
+[gd_scene format=3 uid="uid://cld57b5do4uri"]
+
+[ext_resource type="Shader" uid="uid://dbi3d0tcu7mi5" path="res://addons/lesed_psx/shaders/psx_post.gdshader" id="1_hapya"]
+[ext_resource type="PackedScene" uid="uid://xpq10dtc2am5" path="res://addons/psx_building_kit/models/ground_grass_model.glb" id="2_4t4ws"]
+[ext_resource type="Script" uid="uid://duhjvn2w5axnj" path="res://addons/psx/addons/psx_look/shaders/psx_view.gd" id="2_fjkpi"]
+[ext_resource type="PackedScene" uid="uid://db8ldujxq6gpi" path="res://modeles/house.tscn" id="3_wpm43"]
+[ext_resource type="PackedScene" uid="uid://qcw3145wgyvl" path="res://addons/props/radio.glb" id="5_0aesr"]
+[ext_resource type="Script" uid="uid://hl6thlr24uwm" path="res://porte_arriere_ext.gd" id="5_ydusd"]
+[ext_resource type="PackedScene" uid="uid://nwvp7rrxqami" path="res://addons/props/basketball.glb" id="6_nrs1l"]
+[ext_resource type="PackedScene" uid="uid://7iubnxwc82pj" path="res://addons/props/basketballHoop.glb" id="7_ggkag"]
+[ext_resource type="PackedScene" path="res://addons/psx_building_kit/props/wall_low_stone.tscn" id="8_mf68d"]
+[ext_resource type="PackedScene" uid="uid://extpvrobhybh" path="res://Forest/scenes/boulder_model.tscn" id="9_4eel4"]
+[ext_resource type="PackedScene" uid="uid://c1hlixb8jvyw2" path="res://Forest/scenes/bush_model.tscn" id="10_4by5m"]
+[ext_resource type="Script" uid="uid://bxab0te26fxri" path="res://porte_entree.gd" id="10_fjkpi"]
+[ext_resource type="PackedScene" uid="uid://clctftgiicvgx" path="res://addons/props/breakerBox.glb" id="10_tqqvy"]
+[ext_resource type="PackedScene" uid="uid://byab147t1te6t" path="res://addons/props/chair2.glb" id="11_1cwhh"]
+[ext_resource type="PackedScene" uid="uid://bgwyl2q3kr30s" path="res://Forest/scenes/grass_model.tscn" id="11_f167l"]
+[ext_resource type="PackedScene" uid="uid://byusifwuihb0b" path="res://addons/props/cup2.glb" id="12_qreix"]
+[ext_resource type="PackedScene" uid="uid://dwoj4r37lltp3" path="res://fps/Prefabs/player.tscn" id="12_ytmun"]
+[ext_resource type="PackedScene" uid="uid://c2aphy4wk2yk" path="res://addons/props/cup3.glb" id="13_fjkpi"]
+[ext_resource type="PackedScene" uid="uid://cne63ntm2221c" path="res://addons/props/tableSmall3.glb" id="14_5irob"]
+[ext_resource type="PackedScene" uid="uid://kufxdhexs14k" path="res://addons/geometry/doorWood2.glb" id="16_fjkpi"]
+[ext_resource type="PackedScene" uid="uid://bibn2cl28uvsx" path="res://addons/psx_building_kit/models/wall_post_brick_model.glb" id="17_5irob"]
+[ext_resource type="PackedScene" uid="uid://0lqjri8wom1e" path="res://Forest/scenes/pine_model.tscn" id="19_4qaua"]
+[ext_resource type="PackedScene" uid="uid://c7wxevrk4vvo2" path="res://addons/psx_building_kit/models/wall_post_low_stone_model.glb" id="20_47v8k"]
+[ext_resource type="Script" uid="uid://fub7riqxtjy5" path="res://ambiance.gd" id="24_ro4o2"]
+[ext_resource type="PackedScene" uid="uid://i2pf5d623ba2" path="res://Forest/scenes/fence_model.tscn" id="24_ydusd"]
+[ext_resource type="PackedScene" uid="uid://d0x65eehthfb7" path="res://Forest/scenes/log_model.tscn" id="25_slf6h"]
+[ext_resource type="Script" uid="uid://csts3q2l6mqs5" path="res://zone_passage_foret.gd" id="26_67u87"]
+[ext_resource type="PackedScene" path="res://addons/psx_building_kit/props/ground_grass.tscn" id="29_b0em2"]
+[ext_resource type="PackedScene" uid="uid://hg5ecy0hbpn4" path="res://Other/trashcan_bake.glb" id="32_iki4n"]
+[ext_resource type="PackedScene" uid="uid://dqfj8pqud2k7h" path="res://pickup.tscn" id="32_j2oku"]
+[ext_resource type="Script" uid="uid://crl1cnrfts6i7" path="res://zone_depot.gd" id="33_b0em2"]
+[ext_resource type="PackedScene" uid="uid://cjier0n5gvfrq" path="res://addons/props/flashlight.glb" id="33_iki4n"]
+[ext_resource type="PackedScene" uid="uid://yvhetvlpp6ow" path="res://addons/props/trashBag2.glb" id="33_ro4o2"]
+[ext_resource type="Script" uid="uid://s8a0mq6mtnfg" path="res://barriere.gd" id="34_ro4o2"]
+[ext_resource type="Script" uid="uid://u02dyh86ds7" path="res://message_barriere_foret.gd" id="35_ro4o2"]
+[ext_resource type="PackedScene" uid="uid://elmswb0lryag" path="res://Other/low_poly_psx_bicycle.glb" id="36_b0em2"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_f4g6i"]
+shader = ExtResource("1_hapya")
+shader_parameter/color_levels = 10.0
+shader_parameter/dither_strength = 0.7
+shader_parameter/resolution = Vector2(320, 180)
+shader_parameter/scanlines = 0.1
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_t0g23"]
+size = Vector3(1.6922913, 2.7158203, 1.0439453)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f4g6i"]
+size = Vector3(15.794933, 1, 13.16523)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ftxvd"]
+size = Vector3(17.460907, 1.9192505, 0.3107605)
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_t0g23"]
+radius = 0.4633789
+height = 1.7602539
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fxf85"]
+size = Vector3(0.54974365, 0.56433105, 0.68292236)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_fjkpi"]
+radius = 0.33765554
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kc72v"]
+size = Vector3(2.0428467, 2.401245, 0.60253906)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1rj33"]
+size = Vector3(9.029541, 2.0926514, 0.16845703)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_skv6a"]
+size = Vector3(9.86084, 2.022583, 0.2602539)
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_67u87"]
+
+[sub_resource type="Sky" id="Sky_b0em2"]
+sky_material = SubResource("ProceduralSkyMaterial_67u87")
+radiance_size = 0
+
+[sub_resource type="Environment" id="Environment_ftxvd"]
+background_mode = 2
+background_color = Color(0.32941177, 0.37254903, 0.41960785, 1)
+sky = SubResource("Sky_b0em2")
+ambient_light_source = 3
+ambient_light_color = Color(0.32941177, 0.37254903, 0.41960785, 1)
+fog_enabled = true
+fog_light_color = Color(0.32941177, 0.37254903, 0.41960785, 1)
+fog_density = 0.0
+fog_sky_affect = 0.474
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0kuxi"]
+size = Vector3(8.944092, 2.2716064, 0.17999268)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hub0e"]
+size = Vector3(0.5118408, 1.9766846, 1.6064453)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3c4aj"]
+size = Vector3(1.5820313, 1.3413086, 1.5048828)
+
+[node name="exterieur1" type="Node3D" unique_id=753338922]
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=832192464]
+texture_filter = 1
+material = SubResource("ShaderMaterial_f4g6i")
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch = true
+stretch_shrink = 4
+script = ExtResource("2_fjkpi")
+pixel_scale = 4
+color_levels = 10.0
+dither = 0.7
+scanlines = 0.1
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=2042061332]
+handle_input_locally = false
+size = Vector2i(320, 180)
+render_target_update_mode = 4
+
+[node name="exterieur" type="Node3D" parent="SubViewportContainer/SubViewport" unique_id=1098379901]
+
+[node name="house" parent="SubViewportContainer/SubViewport/exterieur" unique_id=1620560315 instance=ExtResource("3_wpm43")]
+
+[node name="doorWood22" parent="SubViewportContainer/SubViewport/exterieur/house" unique_id=1996910805 instance=ExtResource("16_fjkpi")]
+transform = Transform3D(0.615, 0, 0, 0, 0.841, 0, 0, 0, 1, 3.9669008, 0.02072072, -0.99872667)
+
+[node name="porte_arriere_ext" type="Area3D" parent="SubViewportContainer/SubViewport/exterieur/house/doorWood22" unique_id=1686676263 node_paths=PackedStringArray("label_interaction")]
+script = ExtResource("5_ydusd")
+label_interaction = NodePath("../../../../../CanvasLayer/LabelInteraction")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/house/doorWood22/porte_arriere_ext" unique_id=61751028]
+transform = Transform3D(1, 0, 0, 0, 0.99999976, 0, 0, 0, 1, -0.041000366, 0.85791, 2.2647166)
+shape = SubResource("BoxShape3D_t0g23")
+
+[node name="porte_entree" type="Area3D" parent="SubViewportContainer/SubViewport/exterieur/house" unique_id=7926563 node_paths=PackedStringArray("label_interaction")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.6548767)
+script = ExtResource("10_fjkpi")
+label_interaction = NodePath("../../../../CanvasLayer/LabelInteraction")
+
+[node name="CollisionPolygon3D" type="CollisionPolygon3D" parent="SubViewportContainer/SubViewport/exterieur/house/porte_entree" unique_id=955279376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.768407, 2.6429763, 9.49231)
+polygon = PackedVector2Array(-2.865974, -0.47425032, -1.7597146, -0.4314325, -1.8715949, -2.5458002, -2.8209815, -2.4958124)
+
+[node name="wall_post_brick_model2" parent="SubViewportContainer/SubViewport/exterieur/house" unique_id=1856800860 instance=ExtResource("17_5irob")]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 10.338542, 0.0070170173, 8.799943)
+
+[node name="wall_post_brick_model" parent="SubViewportContainer/SubViewport/exterieur/house" unique_id=1474947486 instance=ExtResource("17_5irob")]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 1, 2.3916326, -0.024255808, 1.1773628)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur" unique_id=2027604292 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2904545, 0, 1.3001745)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model" unique_id=224578535 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model" unique_id=720586622 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model" unique_id=114710673 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model" unique_id=21591014 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8495917, 0, 0.08170438)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3" unique_id=2074511317 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3" unique_id=2091353112 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3/ground_grass_model4" unique_id=1563752625 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3/ground_grass_model4" unique_id=456769584 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3/ground_grass_model4" unique_id=1818318100 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3/ground_grass_model4" unique_id=996573375 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=60803297 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1720567752 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=1261202065 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=1433426195 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=1603449324 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model" unique_id=823929482]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/StaticBody3D" unique_id=1994862532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="wall_low_stone" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model" unique_id=635682014 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018772244, -0.024255872, 0.38127708)
+
+[node name="wall_low_stone3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model" unique_id=1361307439 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.027347, -0.024255872, 0.38127708)
+
+[node name="wall_low_stone4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model" unique_id=1372918906 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.992807, -0.024255872, 0.38127708)
+
+[node name="wall_low_stone5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model" unique_id=1014849302 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.955938, -0.024255872, 0.38127708)
+
+[node name="wall_low_stone2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model" unique_id=1150663456 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.990554, -0.024255872, 0.38127708)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/wall_low_stone2" unique_id=1042065027]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model/wall_low_stone2/StaticBody3D" unique_id=425468509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.2304535, 0.9560914, -0.0016326904)
+shape = SubResource("BoxShape3D_ftxvd")
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur" unique_id=46441190 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2904545, 0, 1.3001745)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2" unique_id=1984548265 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2" unique_id=951381790 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2" unique_id=951990412 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2" unique_id=1752122209 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8495917, 0, 0.08170438)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3" unique_id=1994500063 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3" unique_id=1478469446 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3/ground_grass_model4" unique_id=1471182580 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3/ground_grass_model4" unique_id=495961155 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3/ground_grass_model4" unique_id=1247148248 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3/ground_grass_model4" unique_id=1937409911 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=397490754 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=2142111845 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=1651817001 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=1888078308 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=1932467721 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2" unique_id=1425217100]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/StaticBody3D" unique_id=838132168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="wall_low_stone" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2" unique_id=2075461555 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.018772244, -0.024255872, 0.38127708)
+
+[node name="wall_low_stone3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2" unique_id=948822887 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.027347, -0.024255872, 0.38127708)
+
+[node name="wall_low_stone4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2" unique_id=1727766226 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.992807, -0.024255872, 0.38127708)
+
+[node name="wall_low_stone5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2" unique_id=1841450052 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.955938, -0.024255872, 0.38127708)
+
+[node name="wall_low_stone2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2" unique_id=559617173 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.990554, -0.024255872, 0.38127708)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/wall_low_stone2" unique_id=65454359]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model2/wall_low_stone2/StaticBody3D" unique_id=581287912]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.2304535, 0.9560914, -0.0016326904)
+shape = SubResource("BoxShape3D_ftxvd")
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur" unique_id=304439953 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2904545, 0, 1.3001745)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3" unique_id=1183771843 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3" unique_id=1929481435 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3" unique_id=1250326398 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3" unique_id=807845142 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8495917, 0, 0.08170438)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3" unique_id=811882387 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3" unique_id=1730236255 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3/ground_grass_model4" unique_id=1101469767 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3/ground_grass_model4" unique_id=2077774104 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3/ground_grass_model4" unique_id=613480686 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3/ground_grass_model4" unique_id=1412174851 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=852415035 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1953304770 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=657089619 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=177160519 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=433939752 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3" unique_id=1442734277]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model3/StaticBody3D" unique_id=356232500]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur" unique_id=1167889152 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.206221, 0, 1.3001745)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4" unique_id=1324166392 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4" unique_id=570907474 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4" unique_id=522811194 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4" unique_id=793124608 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8495917, 0, 0.08170438)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3" unique_id=1419784636 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3" unique_id=1630921235 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3/ground_grass_model4" unique_id=104342539 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3/ground_grass_model4" unique_id=743694478 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3/ground_grass_model4" unique_id=853737961 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3/ground_grass_model4" unique_id=413065132 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=471982314 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1688687174 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=1394371363 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=812520935 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=1700693239 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4" unique_id=1202529260]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model4/StaticBody3D" unique_id=489130986]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur" unique_id=1056186664 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.206221, 0, 14.355278)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5" unique_id=1174632606 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5" unique_id=1693230352 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5" unique_id=1045712953 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5" unique_id=1122332046 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8495917, 0, 0.08170438)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3" unique_id=18278842 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3" unique_id=753145542 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4" unique_id=931381654 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4" unique_id=1103313688 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4" unique_id=728761810 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4" unique_id=67484785 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1036395393 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1457582454 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=588796896 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=664658251 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=322188711 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=121876890 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.599808, 0, -0.800144, 0, 1, 0, 0.800144, 0, 0.599808, 12.088206, -0.024215432, -5.5372868)
+
+[node name="grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1693844758 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.68463033, 0, -0.7288905, 0, 1, 0, 0.7288905, 0, 0.68463033, 11.739465, -0.024215551, -5.422885)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5" unique_id=1213924100]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model5/StaticBody3D" unique_id=561985043]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="ground_grass_model6" parent="SubViewportContainer/SubViewport/exterieur" unique_id=1474416597 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5867839, 0, 14.355278)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6" unique_id=850490320 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6" unique_id=28840563 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6" unique_id=1860879792 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6" unique_id=1102688093 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.848637, 0.002191484, 0.08249092)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3" unique_id=2098665936 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3" unique_id=2007902326 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3/ground_grass_model4" unique_id=174030344 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3/ground_grass_model4" unique_id=920311064 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3/ground_grass_model4" unique_id=162574985 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3/ground_grass_model4" unique_id=292358403 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1878787136 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=435279131 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=630841221 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=475197149 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=1252824582 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6" unique_id=1344693440]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1497504922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="boulder_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1656388717 instance=ExtResource("9_4eel4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.203426, -0.049357876, 4.0472393)
+
+[node name="boulder_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1313612395 instance=ExtResource("9_4eel4")]
+transform = Transform3D(0.6377015, 0, 0.7702836, 0, 1, 0, -0.7702836, 0, 0.6377015, -4.6707816, -0.049357876, 5.0109444)
+
+[node name="boulder_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1712757683 instance=ExtResource("9_4eel4")]
+transform = Transform3D(-0.3722386, 0, 0.9281372, 0.77602786, -0.54855657, 0.31123367, 0.5091357, 0.8361136, 0.20419393, -3.8234954, 0.5303608, 4.478241)
+
+[node name="bush_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1093500239 instance=ExtResource("10_4by5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.838886, -0.010361433, -4.0207157)
+
+[node name="bush_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=763051508 instance=ExtResource("10_4by5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.93319, 0.28377074, 3.4628582)
+
+[node name="bush_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=726241133 instance=ExtResource("10_4by5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.08395, 0.2837705, 3.1207256)
+
+[node name="bush_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=616044450 instance=ExtResource("10_4by5m")]
+transform = Transform3D(0.0042171148, -0.99943316, 0.033400755, 0.12519258, 0.033665925, 0.9915611, -0.9921235, 0, 0.12526359, 15.786364, 0.28377074, -0.22191238)
+
+[node name="bush_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1732763927 instance=ExtResource("10_4by5m")]
+transform = Transform3D(0.70616215, 0, 0.70805013, 0, 1, 0, -0.70805013, 0, 0.70616215, 16.845337, 0.28377074, 4.946537)
+
+[node name="bush_model6" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1848402979 instance=ExtResource("10_4by5m")]
+transform = Transform3D(-0.75096756, 0, -0.6603391, 0, 1, 0, 0.6603391, 0, -0.75096756, 16.159925, 0.28377098, 3.8920288)
+
+[node name="grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1624180361 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.668362, -0.024215432, -2.8791552)
+
+[node name="grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=2002538471 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.475218, -0.024215432, -0.7654352)
+
+[node name="grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=813202950 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.96352, -0.024215432, -2.800496)
+
+[node name="grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=2102926233 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.497686, -0.024215193, 2.6124172)
+
+[node name="grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1646319969 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.335003, -0.024215432, 3.805746)
+
+[node name="grass_model6" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=977210056 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7502098, -0.024215193, 2.3401108)
+
+[node name="grass_model7" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=938395980 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2205615, -0.024215432, 1.4220352)
+
+[node name="grass_model8" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=146332941 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0585203, -0.024215432, -0.2706251)
+
+[node name="grass_model9" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=987409585 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23851442, -0.02421567, 0.8611202)
+
+[node name="grass_model10" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1881279354 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9124284, -0.024215432, -1.7817078)
+
+[node name="grass_model11" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=1118790030 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.765924, -0.024215432, -0.67709255)
+
+[node name="grass_model12" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=432638528 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.6647176, 0, -0.7470947, 0, 1, 0, 0.7470947, 0, 0.6647176, 10.765783, -0.024215432, -0.08006668)
+
+[node name="grass_model13" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=216722464 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.9217168, 0, -0.38786352, 0, 1, 0, 0.38786352, 0, 0.9217168, 10.599306, -0.024215432, -0.32029724)
+
+[node name="grass_model14" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model6/StaticBody3D" unique_id=442642988 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.8183568, 0, -0.5747105, 0, 1, 0, 0.5747105, 0, 0.8183568, 8.080235, -0.024215193, -1.292223)
+
+[node name="ground_grass_model7" parent="SubViewportContainer/SubViewport/exterieur" unique_id=367618664 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.835909, 0, 14.355278)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7" unique_id=1058204743 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7" unique_id=1096847309 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7" unique_id=2042050257 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7" unique_id=1557530792 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8495917, 0, 0.08170438)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3" unique_id=2002714285 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3" unique_id=1422235607 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3/ground_grass_model4" unique_id=726270577 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3/ground_grass_model4" unique_id=1159039512 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3/ground_grass_model4" unique_id=1980506997 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3/ground_grass_model4" unique_id=1927396487 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1284976266 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=615518817 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=1453784988 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=763735323 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=1562307591 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7" unique_id=59654961]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model7/StaticBody3D" unique_id=738762938]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="ground_grass_model8" parent="SubViewportContainer/SubViewport/exterieur" unique_id=751605611 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.835909, 0, 1.2861032)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8" unique_id=1951056892 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8" unique_id=1009168624 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8" unique_id=1369372985 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8" unique_id=1238140262 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8495917, 0, 0.08170438)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3" unique_id=582879239 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3" unique_id=1990573986 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3/ground_grass_model4" unique_id=1370316774 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3/ground_grass_model4" unique_id=1190933050 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3/ground_grass_model4" unique_id=985550617 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3/ground_grass_model4" unique_id=421529872 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=349496668 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1478405183 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=1304022062 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=1879252815 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=1404112939 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8" unique_id=121390060]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model8/StaticBody3D" unique_id=429042388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="ground_grass_model9" parent="SubViewportContainer/SubViewport/exterieur" unique_id=2081080957 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.835909, 0, -11.93736)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9" unique_id=195028505 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9" unique_id=1202523707 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9" unique_id=2123906602 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9" unique_id=398188713 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8495917, 0, 0.08170438)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3" unique_id=736543286 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3" unique_id=1553663704 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3/ground_grass_model4" unique_id=1039985763 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3/ground_grass_model4" unique_id=365169531 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3/ground_grass_model4" unique_id=791482682 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3/ground_grass_model4" unique_id=1589210267 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=397699943 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=2036070745 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=1610473359 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=2096413182 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=1366680857 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9" unique_id=1207433890]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model9/StaticBody3D" unique_id=211328272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="ground_grass_model10" parent="SubViewportContainer/SubViewport/exterieur" unique_id=1155563094 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2237053, 0, -11.93736)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10" unique_id=1597940562 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10" unique_id=1257256234 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10" unique_id=1772393948 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10" unique_id=686324919 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8495917, 0, 0.08170438)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3" unique_id=90018255 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3" unique_id=737760097 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3/ground_grass_model4" unique_id=631986119 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3/ground_grass_model4" unique_id=1792428377 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3/ground_grass_model4" unique_id=26605005 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3/ground_grass_model4" unique_id=2064445574 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=216752329 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1564543609 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=632082698 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=868706090 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=1515289589 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10" unique_id=812652889]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model10/StaticBody3D" unique_id=794197041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="ground_grass_model11" parent="SubViewportContainer/SubViewport/exterieur" unique_id=600935534 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.063215, 0, -11.9265175)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11" unique_id=349315658 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11" unique_id=1104792624 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.040206313, 0, 7.9416075)
+
+[node name="ground_grass_model5" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11" unique_id=2128302949 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0362425, 0, 7.8681135)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11" unique_id=964714908 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.8495917, 0, 0.08170438)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3" unique_id=1884446602 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049427032, 0, 11.870095)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3" unique_id=537372101 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.800164, 0, 11.841168)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3/ground_grass_model4" unique_id=1397582638 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.11550808)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3/ground_grass_model4" unique_id=1405603477 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.84037, 0, -3.8909378)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3/ground_grass_model4" unique_id=1955179749 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.845627, 0, 0.024871826)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3/ground_grass_model4" unique_id=958685668 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.805422, 0, -7.8639584)
+
+[node name="ground_grass_model4" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1837802012 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.030984879, 0, 3.907565)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3/ground_grass_model4/ground_grass_model4" unique_id=1174493299 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009222031, 0, -3.981265)
+
+[node name="ground_grass_model2" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=562038427 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9868145, 0, 3.98532)
+
+[node name="ground_grass_model3" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model" unique_id=295468361 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.836406, 0, 3.9036155)
+
+[node name="ground_grass_model" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/ground_grass_model3/ground_grass_model4/ground_grass_model4/ground_grass_model/ground_grass_model3" unique_id=1512428894 instance=ExtResource("2_4t4ws")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.996036, 0, -0.004055023)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11" unique_id=731454133]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/ground_grass_model11/StaticBody3D" unique_id=223053443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.928738, -0.52425575, 7.2576103)
+shape = SubResource("BoxShape3D_f4g6i")
+
+[node name="OBJETS" type="Node3D" parent="SubViewportContainer/SubViewport/exterieur" unique_id=37573218]
+
+[node name="breakerBox2" parent="SubViewportContainer/SubViewport/exterieur/OBJETS" unique_id=1977502580 instance=ExtResource("10_tqqvy")]
+transform = Transform3D(0.104444765, 0, 0.9945307, 0, 1, 0, -0.9945307, 0, 0.104444765, 9.813286, 1.4784857, 1.0494444)
+
+[node name="chair22" parent="SubViewportContainer/SubViewport/exterieur/OBJETS" unique_id=176616667 instance=ExtResource("11_1cwhh")]
+transform = Transform3D(0.82097363, 0, 0.73212177, 0, 1.1, 0, -0.73212177, 0, 0.82097363, 11.180134, -0.024255514, 4.106827)
+
+[node name="chair23" parent="SubViewportContainer/SubViewport/exterieur/OBJETS/chair22" unique_id=390356666 instance=ExtResource("11_1cwhh")]
+transform = Transform3D(0.0077216327, 0, 0.9999702, 0, 1, 0, -0.9999702, 0, 0.0077216327, -0.8107424, 0, 0.9573345)
+
+[node name="cup22" parent="SubViewportContainer/SubViewport/exterieur/OBJETS/chair22" unique_id=1457091403 instance=ExtResource("12_qreix")]
+transform = Transform3D(0.48598933, 0, 0.87396467, 0, 1, 0, -0.87396467, 0, 0.48598933, -0.16536093, 0.3553489, 1.155407)
+
+[node name="cup32" parent="SubViewportContainer/SubViewport/exterieur/OBJETS/chair22" unique_id=667210209 instance=ExtResource("13_fjkpi")]
+transform = Transform3D(0.7463397, 0, -0.66556525, 0, 1, 0, 0.66556525, 0, 0.7463397, 0.11193466, 0.3563734, 0.894598)
+
+[node name="tableSmall32" parent="SubViewportContainer/SubViewport/exterieur/OBJETS/chair22" unique_id=1249309417 instance=ExtResource("14_5irob")]
+transform = Transform3D(0.81243896, 0, 0.5830462, 0, 1, 0, -0.5830462, 0, 0.81243896, 0.024220943, 0.008011785, 1.1446352)
+
+[node name="radio2" parent="SubViewportContainer/SubViewport/exterieur/OBJETS/chair22" unique_id=334652684 instance=ExtResource("5_0aesr")]
+transform = Transform3D(-0.45864934, 0, -0.88861734, 0, 1, 0, 0.88861734, 0, -0.45864934, 0.19398451, 0.35343638, 1.1454287)
+
+[node name="basketball2" parent="SubViewportContainer/SubViewport/exterieur/OBJETS" unique_id=26414705 instance=ExtResource("6_nrs1l")]
+transform = Transform3D(0.7945815, -0.4968939, -0.5759662, 0.6110273, -0.079169, 0.91125065, -0.45308506, -0.9781763, 0.21882688, 2.0354917, 3.1120443, 6.193561)
+
+[node name="basketballHoop2" parent="SubViewportContainer/SubViewport/exterieur/OBJETS" unique_id=1327976189 instance=ExtResource("7_ggkag")]
+transform = Transform3D(-0.0620016, 0, -1.0982512, 0, 1.1, 0, 1.0982512, 0, -0.0620016, 2.2620583, 2.2827945, 6.7501383)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/OBJETS" unique_id=764525377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.395559, 0, -4.370662)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/OBJETS/StaticBody3D" unique_id=643589966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2286024, 0.49243504, 8.459263)
+shape = SubResource("CapsuleShape3D_t0g23")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/OBJETS/StaticBody3D" unique_id=449238789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2286024, 0.49243504, 9.9368)
+shape = SubResource("CapsuleShape3D_t0g23")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/OBJETS/StaticBody3D" unique_id=943564790]
+transform = Transform3D(0.97676253, 0, -0.21432433, 0, 1, 0, 0.21432433, 0, 0.97676253, -3.3350353, 0.27460057, 9.4253025)
+shape = SubResource("BoxShape3D_fxf85")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/OBJETS/StaticBody3D" unique_id=1357253381]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.550975, 1.8309388, 11.100092)
+shape = SubResource("SphereShape3D_fjkpi")
+
+[node name="Lights" type="Node3D" parent="SubViewportContainer/SubViewport/exterieur" unique_id=2095398268]
+
+[node name="AreaLight3D" type="AreaLight3D" parent="SubViewportContainer/SubViewport/exterieur/Lights" unique_id=927740032]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 8.651028, 1.5609446, 8.850121)
+light_color = Color(1, 1, 0.48000002, 1)
+light_energy = 16.0
+area_range = 11.353
+area_size = Vector2(1.1001186, 1.1044812)
+
+[node name="AreaLight3D2" type="AreaLight3D" parent="SubViewportContainer/SubViewport/exterieur/Lights" unique_id=134699647]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.0786138, 1.5320852, 8.896166)
+light_color = Color(1, 1, 0.39, 1)
+light_energy = 16.0
+area_range = 11.353
+area_size = Vector2(1.2206111, 1.1015615)
+
+[node name="AreaLight3D3" type="AreaLight3D" parent="SubViewportContainer/SubViewport/exterieur/Lights" unique_id=1254641769]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.258632, 1.7048674, 4.182746)
+light_color = Color(1, 1, 0.38, 1)
+light_energy = 16.0
+area_range = 11.353
+area_size = Vector2(1.1567154, 1.1004243)
+
+[node name="AreaLight3D4" type="AreaLight3D" parent="SubViewportContainer/SubViewport/exterieur/Lights" unique_id=2050766712]
+transform = Transform3D(-1.4901161e-07, 0, -1, 0, 1, 0, 1, 0, -1.4901161e-07, 10.383631, 1.566837, 4.997256)
+light_color = Color(1, 1, 0.43, 1)
+light_energy = 16.0
+area_range = 24.252
+
+[node name="arbre" type="Node3D" parent="SubViewportContainer/SubViewport/exterieur" unique_id=689504831]
+
+[node name="mur" type="Node3D" parent="SubViewportContainer/SubViewport/exterieur" unique_id=1514302581]
+
+[node name="wall_low_stone" parent="SubViewportContainer/SubViewport/exterieur/mur" unique_id=2074065617 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2716823, -0.024255872, 1.6814516)
+
+[node name="wall_low_stone3" parent="SubViewportContainer/SubViewport/exterieur/mur" unique_id=570754981 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.317801, -0.024255872, 1.6814516)
+
+[node name="wall_low_stone4" parent="SubViewportContainer/SubViewport/exterieur/mur" unique_id=1306482493 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.283262, -0.024255872, 1.6814516)
+
+[node name="wall_low_stone5" parent="SubViewportContainer/SubViewport/exterieur/mur" unique_id=215325772 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.246393, -0.024255872, 1.6814516)
+
+[node name="wall_low_stone6" parent="SubViewportContainer/SubViewport/exterieur/mur" unique_id=50364640 instance=ExtResource("8_mf68d")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 16.110485, -0.024255872, 0.58823776)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/mur/wall_low_stone6" unique_id=939470451]
+
+[node name="Node3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/mur/wall_low_stone6/StaticBody3D" unique_id=1946374819]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.039489746, 0.70062256, -0.19873047)
+shape = SubResource("BoxShape3D_kc72v")
+
+[node name="wall_low_stone2" parent="SubViewportContainer/SubViewport/exterieur/mur" unique_id=453609759 instance=ExtResource("8_mf68d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.70009947, -0.024255872, 1.6814516)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur/mur/wall_low_stone2" unique_id=1428985750]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/mur/wall_low_stone2/StaticBody3D" unique_id=2010164309]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.2304535, 0.9560914, -0.0016326904)
+shape = SubResource("BoxShape3D_ftxvd")
+
+[node name="wall_post_low_stone_model2" parent="SubViewportContainer/SubViewport/exterieur/mur" unique_id=1759520790 instance=ExtResource("20_47v8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6044359, -0.020856023, 1.6542847)
+
+[node name="wall_post_low_stone_model" parent="SubViewportContainer/SubViewport/exterieur/mur" unique_id=1032803543 instance=ExtResource("20_47v8k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.110159, -0.020856023, 1.6542847)
+
+[node name="BarriereForet" type="StaticBody3D" parent="SubViewportContainer/SubViewport/exterieur" unique_id=1494353406]
+script = ExtResource("34_ro4o2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/BarriereForet" unique_id=334285072]
+transform = Transform3D(0.999887, 0, 0.015036412, 0, 1, 0, -0.015036412, 0, 0.999887, 5.8903513, 1.0059214, -3.4338877)
+shape = SubResource("BoxShape3D_1rj33")
+debug_color = Color(0.7, 0, 0, 1)
+
+[node name="Area3D" type="Area3D" parent="SubViewportContainer/SubViewport/exterieur/BarriereForet" unique_id=1777221187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8901196, 1.0059214, -3.7942088)
+script = ExtResource("35_ro4o2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/exterieur/BarriereForet/Area3D" unique_id=1160059532]
+transform = Transform3D(0.999887, 0, 0.015036412, 0, 1, 0, -0.015036412, 0, 0.999887, -0.2944212, 0.026916504, 0.46174812)
+shape = SubResource("BoxShape3D_skv6a")
+debug_color = Color(0, 0.59607846, 0.7019608, 1)
+
+[node name="Soleil" type="DirectionalLight3D" parent="SubViewportContainer/SubViewport" unique_id=1399792945 node_paths=PackedStringArray("env_node")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.8291664, 25.297026, 6.453559)
+script = ExtResource("24_ro4o2")
+env_node = NodePath("../WorldEnvironment")
+
+[node name="CanvasViseur" type="CanvasLayer" parent="SubViewportContainer/SubViewport" unique_id=262378584]
+
+[node name="Crosshair" type="TextureRect" parent="SubViewportContainer/SubViewport/CanvasViseur" unique_id=64012333]
+texture_filter = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.5, 0.5)
+mouse_filter = 2
+stretch_mode = 3
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="SubViewportContainer/SubViewport" unique_id=1313093066]
+environment = SubResource("Environment_ftxvd")
+
+[node name="Area3D" type="Area3D" parent="SubViewportContainer/SubViewport" unique_id=1802606769]
+script = ExtResource("26_67u87")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/SubViewport/Area3D" unique_id=904260003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6385317, 1.0386852, -4.491051)
+shape = SubResource("BoxShape3D_0kuxi")
+debug_color = Color(0.7, 0.65333337, 0, 1)
+
+[node name="Player" parent="SubViewportContainer/SubViewport" unique_id=847785220 instance=ExtResource("12_ytmun")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.465839, 0.5950699, 19.442812)
+Jump_Velocity = 4.0
+
+[node name="player Collision" parent="SubViewportContainer/SubViewport/Player" index="0" unique_id=1087238660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.52196026, 0)
+
+[node name="forest" type="Node3D" parent="SubViewportContainer/SubViewport" unique_id=53916982]
+
+[node name="pine_model" parent="SubViewportContainer/SubViewport/forest" unique_id=1747159594 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562358, 0.078104004, 19.96024)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest" unique_id=2005300456 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -9.29857, 0.078104004, 14.4713745)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest" unique_id=398962418 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -8.47131, 0.078104004, 26.517727)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest" unique_id=1920086744 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -6.1391625, 0.078104004, 22.333359)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest" unique_id=2002263972 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -5.4475183, 0.078104004, 17.092194)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest" unique_id=1252249424 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.71784, 0.078104004, 2.9645576)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest" unique_id=57312456 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -12.454052, 0.078104004, -2.5243073)
+
+[node name="pine_model8" parent="SubViewportContainer/SubViewport/forest" unique_id=604970971 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -11.626792, 0.078104004, 9.522045)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest" unique_id=1872903062 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -7.972024, 0.078104004, 9.522045)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest" unique_id=1467483663 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -15.080896, 0.078104004, 9.522045)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest" unique_id=1844778941 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -9.294645, 0.078104004, 5.337677)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest" unique_id=556711964 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -8.603001, 0.078104004, 0.09651184)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest" unique_id=1836982762 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.238559, 0.078104004, 5.2049627)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest" unique_id=1057429046 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -5.9747705, 0.078104004, -0.28390217)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest" unique_id=2137966351 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -5.1475105, 0.078104004, 11.76245)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest" unique_id=1648670528 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -2.1237192, 0.078104004, 2.336917)
+
+[node name="forest2" type="Node3D" parent="SubViewportContainer/SubViewport/forest" unique_id=1952310606]
+transform = Transform3D(0.011655703, 0, -0.99993205, 0, 1, 0, 0.99993205, 0, 0.011655703, 16.972794, 0, 0.23388147)
+
+[node name="pine_model" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=284473181 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562358, 0.078104004, 19.96024)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=1144272238 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -9.29857, 0.078104004, 14.4713745)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=1017878238 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -8.47131, 0.078104004, 26.517727)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=738053833 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -6.1391625, 0.078104004, 22.333359)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=1794137661 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -5.4475183, 0.078104004, 17.092194)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=298939256 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1.0000002, 0, 0, 0, 1, 0, 0, 0, 1.0000002, -13.717844, -1.9558529, 2.9645576)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=864100068 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.84240466, 0, 0.53884596, 0, 1, 0, -0.53884596, 0, 0.84240466, -12.454056, -1.9558529, -2.5243073)
+
+[node name="pine_model17" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=1569604968 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.91809964, 0, 1.8626451e-09, 0, 1, 0, -4.656613e-09, 0, 0.8763624, -13.055084, 2.3124905, 3.6993237)
+
+[node name="pine_model18" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=1430890281 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8365971, 0, 0.46144938, 0, 1, 0, -0.53513116, 0, 0.72140676, -11.896265, 3.7106104, -1.3499699)
+
+[node name="pine_model19" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=646563258 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.31478047, 0, -0.94916505, 0, 1, 0, 0.94916505, 0, 0.31478047, -10.89592, 0.078104004, 12.171081)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=996370244 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.72292084, 0, 1.2274132, 0, 0.72292084, 0, 0.69093096, -9.294645, -2.4096165, 5.337677)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=477642227 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -8.603001, 0.078104004, 0.09651184)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=270288273 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1.0000002, 0, 0, 0, 1.2274132, 0, 0, 0, 1.0000002, -7.2385597, -2.4096165, 5.2049627)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=76085578 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -5.9747705, 0.078104004, -0.28390217)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=579207213 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886495, 0, -0.6148433, 0, 1, 0, 0.6148433, 0, -0.7886495, -2.2780604, 0.078104004, 16.751265)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=254813409 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.91395915, 0, -0.40580654, 0, 1, 0, 0.40580654, 0, -0.91395915, -1.7380776, 0.078104004, -1.6790981)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=529301228 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -2.1237192, 0.078104004, 2.336917)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest/forest2" unique_id=1694850529 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.36843348, 0, 0.9296545, 0, 1, 0, -0.9296545, 0, 0.36843348, -3.0116558, 0.078104004, 6.230629)
+
+[node name="forest5" type="Node3D" parent="SubViewportContainer/SubViewport/forest" unique_id=470656205]
+transform = Transform3D(0.010011736, 0, 0.99995, 0, 1.345361, 0, -0.99995, 0, 0.010011736, -12.580372, 0, -22.91415)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=339413027 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424043, 0, 0.53884584, 0, 1.227413, 0, -0.53884584, 0, 0.8424043, -9.298566, -1.7664465, 14.471373)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=766902562 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148431, 0, 1, 0, 0.6148431, 0, -0.7886494, -8.471308, -1.9558529, 26.517727)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1175911857 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 0.9999999, 0, 0.7229207, 0, 0.69093096, -8.53369, 0.078104, 22.508245)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=2009217101 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.97906387, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.97906387, -5.4475174, -1.9558529, 17.092194)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1746723970 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.71784, 0.078104004, 2.9645576)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=988340319 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424043, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424043, -12.45405, -1.9558529, -2.5243092)
+
+[node name="pine_model8" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=189230615 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148431, 0, 1, 0, 0.6148431, 0, -0.7886494, -11.62679, -1.9558529, 9.522045)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1883969670 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -9.294643, -1.9558529, 5.337675)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=852423292 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.97906387, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.97906387, -8.602999, -1.9558529, 0.09650993)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1642818314 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.238559, 0.078104004, 5.2049627)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=122243677 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -5.9747705, 0.078104004, -0.28390217)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1145819312 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148431, 0, 1, 0, 0.6148431, 0, -0.7886494, -5.1475086, -1.9558529, 11.762448)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=476899788 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -2.815359, -1.9558529, 7.57808)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=920856351 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.97906387, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.97906387, -2.1237144, -1.9558529, 2.336917)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=724014857 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.91565794, 0, -1.0244548e-08, 0, 1.227413, 0, 6.519258e-09, 0, 0.87794065, -11.089989, -0.7181735, 23.537685)
+
+[node name="pine_model17" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=158062643 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7913765, 0, -0.5268146, 0, 1, 0, 0.6169689, 0, -0.6757369, -9.208172, 3.7106104, 26.03277)
+
+[node name="pine_model18" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=15821205 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8758985, 0, -0.18231305, 0, 0.9999999, 0, 0.18210405, 0, 0.8769036, -6.4323006, 0.67167866, 17.76342)
+
+[node name="pine_model26" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1933144249 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8758982, 0, -0.18231305, 0, 1.227413, 0, 0.18210398, 0, 0.8769033, -6.437496, 0.1609994, 15.7072)
+
+[node name="pine_model27" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1751581950 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.875898, 0, -0.18231305, 0, 1.227413, 0, 0.18210393, 0, 0.8769031, -3.860548, 0.93164396, 20.62246)
+
+[node name="pine_model28" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1794875796 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8758981, 0, -0.18231305, 0, 0.9999999, 0, 0.18210396, 0, 0.87690324, -3.889429, 2.0655158, 17.73796)
+
+[node name="pine_model19" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=98856508 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.83396703, 0, 0.46144363, 0, 1.227413, 0, -0.53344905, 0, 0.72139734, -12.847951, 2.6921387, 0.5584345)
+
+[node name="pine_model20" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1470839048 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7913765, 0, -0.5268146, 0, 1.8007234, 0, 0.6169689, 0, -0.6757369, -12.094309, -0.13683309, 11.125271)
+
+[node name="pine_model21" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=193912128 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6647986, 0, -0.62201154, 0, 1, 0, 0.6955785, 0, 0.594487, -9.954595, 3.7106104, 7.4537826)
+
+[node name="pine_model22" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1565289060 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8758985, 0, -0.18231305, 0, 1.227413, 0, 0.18210405, 0, 0.8769036, -9.318435, 2.6921387, 2.855917)
+
+[node name="pine_model23" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1758826936 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7913765, 0, -0.5268146, 0, 0.99999994, 0, 0.6169689, 0, -0.6757369, -6.1551437, 2.944708, 13.088002)
+
+[node name="pine_model24" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1692660702 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.66479856, 0, -0.62201154, 0, 0.99999994, 0, 0.6955785, 0, 0.59448695, -4.015419, 2.944708, 9.416513)
+
+[node name="pine_model25" parent="SubViewportContainer/SubViewport/forest/forest5" unique_id=1302893207 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8758986, 0, -0.18231305, 0, 1, 0, 0.18210408, 0, 0.8769037, -3.379261, 3.7106104, 4.8186555)
+
+[node name="forest3" type="Node3D" parent="SubViewportContainer/SubViewport/forest" unique_id=1421715593]
+transform = Transform3D(0.9974934, 0, -0.0707608, 0, 1.1567404, 0, 0.0707608, 0, 0.9974934, 35.06212, 0, -6.846005)
+
+[node name="pine_model" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=1892223953 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562358, 0.078104004, 19.96024)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=622395137 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -9.29857, 0.078104004, 14.4713745)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=2144838085 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -8.47131, 0.078104004, 26.517727)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=461694997 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -6.1391625, 0.078104004, 22.333359)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=1912773146 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -5.4475183, 0.078104004, 17.092194)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=108487240 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.71784, 0.078104004, 2.9645576)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=291397131 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -12.454052, 0.078104004, -2.5243073)
+
+[node name="pine_model8" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=147188216 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -11.626792, 0.078104004, 9.522045)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=1258607298 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -9.294645, 0.078104004, 5.337677)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=523330027 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -8.603001, -1.9558529, 0.09651375)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=796328997 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.238559, 0.078104004, 5.2049627)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=1617635028 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -5.9747705, 0.078104004, -0.28390217)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=887412211 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -5.229126, 0.078104004, 10.611954)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=350651372 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.690931, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.690931, -2.7206917, 0.078104004, 8.912655)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=2004704977 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -3.8172913, -1.0144361, 3.7882347)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=675419533 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8438163, 0, -0.19351506, 0, 1.8437209, 0, 0.17543386, 0, 0.930785, -10.628559, 0.8796282, 0.4051075)
+
+[node name="pine_model17" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=2073345219 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8438164, 0, -0.19351506, 0, 1, 0, 0.17543387, 0, 0.9307849, -4.9373646, 3.7106104, 2.4767218)
+
+[node name="bush_model" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=236647493 instance=ExtResource("10_4by5m")]
+transform = Transform3D(0.99749327, 0, 0.070760794, 0, 1, 0, -0.070760794, 0, 0.99749327, -19.559704, -0.016665518, 10.776097)
+
+[node name="bush_model3" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=1970083015 instance=ExtResource("10_4by5m")]
+transform = Transform3D(-0.81485045, 0.49498543, -0.3016761, -0.44978443, -0.86819154, -0.20961243, -0.36566767, -0.035113584, 0.9300827, -19.591278, 0.28377074, 11.797317)
+
+[node name="fence_model" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=53892437 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.99749327, 0, 0.070760794, 0, 1, 0, -0.070760794, 0, 0.99749327, -22.140907, 0.07574425, 16.889626)
+
+[node name="fence_model2" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=57846196 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.99749327, 0, 0.070760794, 0, 1, 0, -0.070760794, 0, 0.99749327, -19.613926, 0.07574425, 16.710365)
+
+[node name="fence_model5" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=2145302700 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.14438054, 0, -0.98952216, 0, 1, 0, 0.98952216, 0, 0.14438054, -18.79257, 0.07574425, 29.144608)
+
+[node name="fence_model6" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=1967747998 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.14438054, 0, -0.98952216, 0, 1, 0, 0.98952216, 0, 0.14438054, -18.426804, 0.07574425, 31.651396)
+
+[node name="fence_model7" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=2123985299 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.14438054, 0, -0.98952216, 0, 1, 0, 0.98952216, 0, 0.14438054, -21.709621, 0.07574425, 29.351543)
+
+[node name="fence_model8" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=941041831 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.14438054, 0, -0.98952216, 0, 1, 0, 0.98952216, 0, 0.14438054, -21.343857, 0.07574425, 31.858328)
+
+[node name="fence_model9" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=1969852500 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.14438057, 0, -0.98952216, 0, 1, 0, 0.98952216, 0, 0.14438057, -21.000107, 0.07574425, 34.560707)
+
+[node name="fence_model10" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=237543589 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.14438057, 0, -0.98952216, 0, 1, 0, 0.98952216, 0, 0.14438057, -20.634344, 0.07574425, 37.067482)
+
+[node name="fence_model11" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=122080694 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.14438057, 0, -0.98952216, 0, 1, 0, 0.98952216, 0, 0.14438057, -17.785904, 0.07574425, 34.332695)
+
+[node name="fence_model12" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=516491964 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.14438057, 0, -0.98952216, 0, 1, 0, 0.98952216, 0, 0.14438057, -17.420143, 0.07574425, 36.83947)
+
+[node name="fence_model3" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=1418037372 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.99749327, 0, 0.070760794, 0, 1, 0, -0.070760794, 0, 0.99749327, -35.490402, 0.07574425, 17.836624)
+
+[node name="fence_model4" parent="SubViewportContainer/SubViewport/forest/forest3" unique_id=1789032723 instance=ExtResource("24_ydusd")]
+transform = Transform3D(0.99749327, 0, 0.070760794, 0, 1, 0, -0.070760794, 0, 0.99749327, -32.96342, 0.07574425, 17.657364)
+
+[node name="forest6" type="Node3D" parent="SubViewportContainer/SubViewport/forest" unique_id=1160439903]
+transform = Transform3D(-0.9974934, 0, 0.07076071, 0, 1, 0, -0.07076071, 0, -0.9974934, 20.517727, 0, 22.594265)
+
+[node name="pine_model" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=1732651055 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562358, 0.078104004, 19.96024)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=789444437 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -9.29857, 0.078104004, 14.4713745)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=928164419 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -8.47131, 0.078104004, 26.517727)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=505854219 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -6.1391625, 0.078104004, 22.333359)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=1493272959 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -5.4475183, 0.078104004, 17.092194)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=1743296709 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.717844, -1.9558529, 2.9645576)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=239696546 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.87234455, 0, 0, 0, 1, 0, 0, 0, 0.92495745, -10.555395, 3.7106104, 4.908497)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=1020146474 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -12.454052, 0.078104004, -2.5243073)
+
+[node name="pine_model8" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=716343172 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -11.626792, 0.078104004, 9.522045)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=240591856 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -9.294645, 0.078104004, 5.337677)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=552946062 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -8.603001, 0.078104004, 0.09651184)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=1309662380 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.238559, 0.078104004, 5.2049627)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=145165022 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -5.9747705, 0.078104004, -0.28390217)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=907574487 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -5.1475105, 0.078104004, 11.76245)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=1471680371 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -2.815364, 0.078104004, 7.578082)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest/forest6" unique_id=1102594266 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -2.1237192, 0.078104004, 2.336917)
+
+[node name="forest7" type="Node3D" parent="SubViewportContainer/SubViewport/forest" unique_id=1206061113]
+transform = Transform3D(-0.14659233, 0, -0.989197, 0, 1.3495355, 0, 0.989197, 0, -0.14659233, 31.953827, -2.931014, -7.641884)
+
+[node name="pine_model" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1993363644 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562358, 0.078104004, 19.96024)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=550409046 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424045, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424045, -9.298569, -1.9558529, 14.471376)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1321506051 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886491, 0, -0.61484283, 0, 0.99999934, 0, 0.61484283, 0, -0.7886491, -2.158512, 0.39397573, 27.145819)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=110244430 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6909311, 0, -0.7229208, 0, 1, 0, 0.7229208, 0, 0.6909311, -6.139164, -1.9558529, 22.333366)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=420958330 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -5.4475183, 0.078104004, 17.092194)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=93812632 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.71784, 0.078104004, 2.9645576)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=26916608 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424045, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424045, -12.454052, -1.9558529, -2.5243053)
+
+[node name="pine_model8" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=433073014 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.61484325, 0, 1, 0, 0.61484325, 0, -0.7886494, -11.626793, -1.9558529, 9.522051)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1372508463 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6909311, 0, -0.7229208, 0, 1, 0, 0.7229208, 0, 0.6909311, -9.294647, -1.9558529, 5.337679)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=2122834891 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.9790642, 0, -0.20355256, 0, 1, 0, 0.20355256, 0, 0.9790642, -8.603001, -1.9558529, 0.09651184)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1522861539 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2385597, -1.9558529, 5.2049656)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1543611863 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -5.9747705, 0.078104004, -0.28390217)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1926924124 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -5.1475105, 0.078104004, 11.76245)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=329823161 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6909311, 0, -0.7229208, 0, 1, 0, 0.7229208, 0, 0.6909311, -2.815363, -1.9558529, 7.578085)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1536953260 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.9790642, 0, -0.20355256, 0, 1, 0, 0.20355256, 0, 0.9790642, -2.1237183, -1.9558529, 2.3369217)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=164974252 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.81759644, 0, 0.46217397, 0, 1, 0, -0.5229773, 0, 0.7225394, -8.015823, 3.7106104, 15.418362)
+
+[node name="pine_model17" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=310553030 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.77578276, 0, -0.5266275, 0, 0.9999999, 0, 0.6048122, 0, -0.6754965, -7.327242, 0.4124421, 25.990986)
+
+[node name="pine_model18" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1910889824 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.65154165, 0, -0.62602395, 0, 1, 0, 0.6817077, 0, 0.598322, -5.1671505, 3.7106104, 22.303493)
+
+[node name="pine_model19" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=118806485 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.81759644, 0, 0.46217397, 0, 1, 0, -0.5229773, 0, 0.7225394, -10.808495, 3.7106104, 0.5133362)
+
+[node name="pine_model20" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=214653887 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7757828, 0, -0.52662754, 0, 1, 0, 0.60481226, 0, -0.6754966, -10.119913, 3.7106104, 11.085955)
+
+[node name="pine_model21" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=2023692438 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.65154165, 0, -0.62602395, 0, 1, 0, 0.6817077, 0, 0.598322, -7.959812, 3.7106104, 7.398451)
+
+[node name="pine_model22" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=2126180195 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8643625, 0, -0.18525931, 0, 1, 0, 0.1797054, 0, 0.8910762, -7.2962303, 3.7106104, 2.79245)
+
+[node name="pine_model23" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1749605116 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.90116084, 0, 0, 0, 1, 0, 0, 0, 0.889248, -6.075817, 3.7106104, 7.270136)
+
+[node name="pine_model26" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=951017607 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562359, 3.2330608, 19.960241)
+
+[node name="pine_model27" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=35016049 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.81759644, 0, 0.462174, 0, 1, 0, -0.52297735, 0, 0.7225394, -8.015823, 6.865567, 15.4183655)
+
+[node name="pine_model28" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=92700877 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6515416, 0, -0.6260239, 0, 1.2274129, 0, 0.68170774, 0, 0.59832203, -5.1671505, 6.0764217, 22.303495)
+
+[node name="pine_model29" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=2119764974 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7757829, 0, -0.5266276, 0, 1, 0, 0.60481226, 0, -0.67549664, -10.119913, 6.865567, 11.0859585)
+
+[node name="pine_model30" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1254146377 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6515417, 0, -0.626024, 0, 1, 0, 0.68170774, 0, 0.59832203, -7.959812, 6.865567, 7.3984528)
+
+[node name="pine_model31" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=319604259 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8643625, 0, -0.1852593, 0, 1, 0, 0.1797054, 0, 0.89107627, -7.2962303, 6.865567, 2.79245)
+
+[node name="pine_model32" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1423421873 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.90116084, 0, 1.4901161e-08, 0, 1, 0, -1.4901161e-08, 0, 0.889248, -6.075817, 6.865567, 7.270138)
+
+[node name="pine_model33" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=532210316 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.077885, 4.899972, 20.333027)
+
+[node name="pine_model34" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1285890122 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.81759644, 0, 0.46217412, 0, 1, 0, -0.52297735, 0, 0.7225394, -10.531349, 8.532478, 15.791163)
+
+[node name="pine_model35" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=502374348 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6515419, 0, -0.626024, 0, 1.2274129, 0, 0.6817079, 0, 0.59832215, -7.682678, 8.122411, 22.676277)
+
+[node name="pine_model36" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1738759613 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7757831, 0, -0.52662784, 0, 1, 0, 0.60481226, 0, -0.67549664, -12.635443, 8.532478, 11.458754)
+
+[node name="pine_model37" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1916345127 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6515419, 0, -0.62602425, 0, 1, 0, 0.681708, 0, 0.5983222, -10.475338, 8.532478, 7.771244)
+
+[node name="pine_model38" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=594442411 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8643625, 0, -0.18525927, 0, 1, 0, 0.1797054, 0, 0.8910765, -9.811756, 8.532478, 3.1652336)
+
+[node name="pine_model39" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=448205900 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.90116084, 0, 7.4505806e-08, 0, 1, 0, -7.4505806e-08, 0, 0.889248, -8.591341, 8.532478, 7.642929)
+
+[node name="pine_model40" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=401602050 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.077885, 3.5589695, 20.333027)
+
+[node name="pine_model41" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=2063567719 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.81759644, 0, 0.46217415, 0, 1, 0, -0.52297735, 0, 0.7225394, -10.531349, 7.191476, 15.791165)
+
+[node name="pine_model42" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1674650924 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.65154195, 0, -0.62602425, 0, 1, 0, 0.681708, 0, 0.5983223, -7.682678, 7.191476, 22.676281)
+
+[node name="pine_model43" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=605878796 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7757832, 0, -0.52662784, 0, 1, 0, 0.60481226, 0, -0.67549664, -12.635443, 7.191476, 11.458757)
+
+[node name="pine_model44" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=567474125 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.65154195, 0, -0.62602425, 0, 1, 0, 0.681708, 0, 0.5983223, -10.475338, 7.191476, 7.771246)
+
+[node name="pine_model45" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1971453554 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8643625, 0, -0.18525925, 0, 1, 0, 0.1797054, 0, 0.89107656, -9.811756, 7.191476, 3.1652336)
+
+[node name="pine_model46" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=709804388 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.90116084, 0, 8.940697e-08, 0, 1, 0, -8.940697e-08, 0, 0.889248, -8.591341, 7.191476, 7.642931)
+
+[node name="pine_model24" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=444649627 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.65154165, 0, -0.62602395, 0, 1, 0, 0.6817077, 0, 0.598322, -2.0380974, 3.7106104, 9.328466)
+
+[node name="pine_model25" parent="SubViewportContainer/SubViewport/forest/forest7" unique_id=1706509443 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8643625, 0, -0.18525931, 0, 1, 0, 0.1797054, 0, 0.8910762, -1.3745213, 3.7106104, 4.722475)
+
+[node name="forest11" type="Node3D" parent="SubViewportContainer/SubViewport/forest" unique_id=781834441]
+transform = Transform3D(0.9884175, 0, -0.15175924, 0, 1.2597135, 0, 0.15175924, 0, 0.9884175, 44.547005, 0, -7.641884)
+
+[node name="pine_model" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=551585025 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562358, 0.078104004, 19.96024)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1166357429 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424047, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424047, -10.990532, -1.2929387, 15.189016)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=995512007 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -8.47131, -1.9558529, 26.517727)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1893591068 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.72292084, 0, 1, 0, 0.72292084, 0, 0.69093096, -6.139168, -1.9558529, 22.333359)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1288031287 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -11.66922, -1.9558529, 18.047462)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=340215812 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.71784, 0.078104004, 2.9645576)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=313692121 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -12.454052, 0.078104004, -2.5243073)
+
+[node name="pine_model8" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1977324100 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -11.626792, 0.078104004, 9.522045)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1768796257 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -9.294645, 0.078104004, 5.337677)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1713806222 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -14.824694, -1.9558529, 1.051775)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=775000387 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.238559, 0.078104004, 5.2049627)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1203612639 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.84240454, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.84240454, -12.196465, 0.078104004, 0.67136097)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=775669820 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -11.452023, -1.9558529, 12.178379)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=114060523 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093114, 0, -0.7229211, 0, 1, 0, 0.7229211, 0, 0.69093114, -11.334808, -2.5363104, 8.886135)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1351117216 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -8.345421, -1.9558529, 3.292181)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=866357516 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.73272, 0, -0.53601325, 0, 1, 0, 0.57123965, 0, -0.6875355, -11.465092, 3.7106104, 25.069118)
+
+[node name="pine_model17" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1880655678 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6891342, 0, -0.61916596, 0, 1, 0, 0.721041, 0, 0.5917673, -9.442055, 1.7981639, 21.250626)
+
+[node name="pine_model18" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=665009971 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8412131, 0, -0.19574435, 0, 1, 0, 0.1748926, 0, 0.94150734, -8.865829, 1.7981639, 16.454521)
+
+[node name="pine_model19" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=924788998 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.84121305, 0, -0.19574435, 0, 1, 0, 0.1748926, 0, 0.94150734, -11.737589, 3.7106104, 0.86994934)
+
+[node name="pine_model23" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1235999438 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8412129, 0, -0.19574434, 0, 0.9999998, 0, 0.17489263, 0, 0.9415072, -12.608246, 2.7865329, -4.8006926)
+
+[node name="pine_model24" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=2042701432 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.84121287, 0, -0.19574435, 0, 0.99999976, 0, 0.17489263, 0, 0.94150716, -10.814476, 2.7865326, -5.0761023)
+
+[node name="pine_model25" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1146620637 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8412128, 0, -0.19574435, 0, 0.99999964, 0, 0.17489263, 0, 0.9415071, -10.443607, 2.7865324, -2.6606169)
+
+[node name="pine_model20" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=2028512972 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.73272, 0, -0.53601325, 0, 1, 0, 0.57123965, 0, -0.6875355, -8.634029, 3.7106104, 11.574948)
+
+[node name="pine_model21" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=1529348719 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6891342, 0, -0.61916596, 0, 1, 0, 0.72104096, 0, 0.59176725, -6.610977, 3.7106104, 7.756452)
+
+[node name="pine_model22" parent="SubViewportContainer/SubViewport/forest/forest11" unique_id=763365433 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.84121305, 0, -0.19574435, 0, 1, 0, 0.1748926, 0, 0.94150734, -6.034748, 3.7106104, 2.9603357)
+
+[node name="forest4" type="Node3D" parent="SubViewportContainer/SubViewport/forest" unique_id=918612596]
+transform = Transform3D(-0.08476841, 0, 0.9964008, 0, 1, 0, -0.9964008, 0, -0.08476841, -1.6918335, 0, 16.756016)
+
+[node name="pine_model" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=992256211 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562358, 0.078104004, 19.96024)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=1243447969 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.5388459, 0, 1, 0, -0.5388459, 0, 0.8424044, -9.369205, 0.078104004, 15.301651)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=1862056364 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -8.47131, 0.078104004, 26.517727)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=944851378 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -6.1391625, 0.078104004, 22.333359)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=1140559254 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -5.4475183, 0.078104004, 17.092194)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=322736844 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.71784, 0.078104004, 2.9645576)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=978539253 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -12.454052, 0.078104004, -2.5243073)
+
+[node name="pine_model8" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=1536556593 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -11.626792, 0.078104004, 9.522045)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=1785559956 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -9.294645, 0.078104004, 5.337677)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=1115762647 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -8.603001, 0.078104004, 0.09651184)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=1497539795 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.238559, 0.078104004, 5.2049627)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=97416446 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -5.9747705, 0.078104004, -0.28390217)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=125069141 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886495, 0, -0.6148433, 0, 1, 0, 0.6148433, 0, -0.7886495, -6.5758305, 0.078104004, 11.023359)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=238640850 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -2.815364, 0.078104004, 7.578082)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=708991660 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -2.1237192, 0.078104004, 2.336917)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest/forest4" unique_id=737945072 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.3491167, 0, -0.93707967, 0, 1, 0, 0.93707967, 0, -0.3491167, -1.0794449, 0.078104004, -1.2063701)
+
+[node name="forest8" type="Node3D" parent="SubViewportContainer/SubViewport/forest" unique_id=1867923710]
+transform = Transform3D(0.05377008, 0, -0.99855345, 0, 1.1409175, 0, 0.99855345, 0, 0.05377008, 32.215515, 0, 38.60525)
+
+[node name="pine_model" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1376848601 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562358, 0.078104004, 19.96024)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=971216427 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -9.29857, 0.078104004, 14.4713745)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=512881813 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -8.47131, 0.078104004, 26.517727)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1573480232 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6909311, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.6909311, -6.139164, -1.9558529, 22.333359)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1222341996 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.97906387, 0, -0.2035526, 0, 1, 0, 0.2035526, 0, 0.97906387, -5.44751, -1.9558529, 17.092194)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1627931789 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.71784, 0.078104004, 2.9645576)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1730633532 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -12.454052, -1.9558529, -2.5243092)
+
+[node name="pine_model8" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=370934016 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -11.626792, 0.078104004, 9.522045)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=140505552 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -9.294645, 0.078104004, 5.337677)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=693045859 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.97906387, 0, -0.2035526, 0, 1, 0, 0.2035526, 0, 0.97906387, -8.602999, -1.9558529, 0.09651184)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=510115709 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.238559, 0.078104004, 5.2049627)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1236009324 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -5.9747705, 0.078104004, -0.28390217)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1463518917 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.78864926, 0, -0.6148431, 0, 1, 0, 0.6148431, 0, -0.78864926, -5.147503, -1.9558529, 11.762449)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1800735091 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6909311, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.6909311, -2.815361, -1.9558529, 7.578083)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1398852211 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.97906387, 0, -0.2035526, 0, 1, 0, 0.2035526, 0, 0.97906387, -2.1237183, -1.9558529, 2.3369179)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=109028865 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.5944552, 0, -0.69573045, 0, 1, 0, 0.6219777, 0, 0.6649443, -9.383118, 3.7106104, 22.126987)
+
+[node name="pine_model17" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1912548113 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8818983, 0, -0.18108389, 0, 1, 0, 0.18335144, 0, 0.8709917, -8.760227, 3.7106104, 17.530287)
+
+[node name="pine_model18" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=481330419 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.84173155, 0, 0.461553, 0, 1, 0, -0.5384153, 0, 0.72156876, -15.2245865, 3.7106104, 0.30547905)
+
+[node name="pine_model19" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1690503133 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8818983, 0, -0.18108389, 0, 1, 0, 0.18335144, 0, 0.8709917, -11.688881, 3.7106104, 2.612955)
+
+[node name="pine_model20" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=1565545627 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7987072, 0, -0.5274093, 0, 1, 0, 0.622684, 0, -0.6764998, -8.496544, 3.7106104, 12.855043)
+
+[node name="pine_model21" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=260600447 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.5944552, 0, -0.69573045, 0, 1, 0, 0.6219777, 0, 0.6649443, -6.367649, 3.7106104, 9.188976)
+
+[node name="pine_model22" parent="SubViewportContainer/SubViewport/forest/forest8" unique_id=322767140 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8818983, 0, -0.18108389, 0, 1, 0, 0.18335144, 0, 0.8709917, -5.7447815, 3.7106104, 4.5922775)
+
+[node name="forest9" type="Node3D" parent="SubViewportContainer/SubViewport/forest" unique_id=2024150548]
+transform = Transform3D(-0.99999064, 0, -0.004355453, 0, 1, 0, 0.004355453, 0, -0.99999064, -25.436747, 0, 22.271992)
+
+[node name="pine_model" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=171484748 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562358, 0.078104004, 19.96024)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=1466805525 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -9.298569, -1.9558529, 14.4713745)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=2142536642 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148431, 0, 1, 0, 0.6148431, 0, -0.7886494, -8.47131, -1.9558529, 26.517727)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=747230368 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6909311, 0, -0.72292084, 0, 1, 0, 0.72292084, 0, 0.6909311, -6.139164, -1.9558529, 22.333359)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=73472317 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -5.4475174, -1.9558529, 17.092194)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=2128123069 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.71784, 0.078104004, 2.9645576)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=59393243 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -12.454052, 0.078104004, -2.5243073)
+
+[node name="pine_model8" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=648840120 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -11.626792, 0.078104004, 9.522045)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=1696530724 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -9.294645, 0.078104004, 5.337677)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=1734178779 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -8.603001, -1.9558529, 0.09651184)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=244350722 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.2385597, -1.9558529, 5.2049656)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=284991523 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -5.9747696, -1.9558529, -0.28390312)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=3061104 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148431, 0, 1, 0, 0.6148431, 0, -0.7886494, -5.1475067, -1.9558529, 11.762454)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=732606302 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6909311, 0, -0.72292084, 0, 1, 0, 0.72292084, 0, 0.6909311, -2.815363, -1.9558529, 7.578082)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=879199225 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -2.1237164, -1.9558529, 2.3369179)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=1019015343 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.7896155, 0, 0.46778876, 0, 1.5013309, 0, -0.50507927, 0, 0.7313176, -12.501318, 0.4203868, 15.551121)
+
+[node name="pine_model17" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=518020854 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7491956, 0, -0.5310011, 0, 1, 0, 0.5840841, 0, -0.68110704, -11.7777195, 3.7106104, 26.594833)
+
+[node name="pine_model18" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=899160658 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.7048976, 0, -0.62094915, 0, 1, 0, 0.7375339, 0, 0.59347177, -9.731228, 1.8957095, 22.758287)
+
+[node name="pine_model19" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=1001653341 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.84696704, 0, -0.1915279, 0, 1, 0, 0.1760889, 0, 0.9212268, -9.123602, 1.9707718, 17.95317)
+
+[node name="pine_model20" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=1511365809 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.84696704, 0, -0.1915279, 0, 1, 0, 0.17608891, 0, 0.9212268, -11.888683, 3.7106104, 2.3724136)
+
+[node name="pine_model21" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=1368569163 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.87752306, 0, 0, 0, 1, 0, -2.3283064e-10, 0, 0.91629136, -10.692671, 3.7106104, 7.0555134)
+
+[node name="pine_model22" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=148278275 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.7896155, 0, 0.46778876, 0, 1, 0, -0.50507927, 0, 0.73131746, -9.583121, 3.7106104, 2.023203)
+
+[node name="pine_model23" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=120531795 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7491956, 0, -0.5310011, 0, 1, 0, 0.5840841, 0, -0.68110704, -8.859514, 3.7106104, 13.066927)
+
+[node name="pine_model24" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=1698020404 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.7048976, 0, -0.6209491, 0, 1, 0, 0.7375339, 0, 0.59347177, -6.8130302, 3.7106104, 9.230369)
+
+[node name="pine_model25" parent="SubViewportContainer/SubViewport/forest/forest9" unique_id=1377242248 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.84696704, 0, -0.1915279, 0, 1, 0, 0.17608891, 0, 0.9212268, -6.205406, 3.7106104, 4.4252567)
+
+[node name="forest10" type="Node3D" parent="SubViewportContainer/SubViewport/forest" unique_id=832727993]
+transform = Transform3D(0.1636964, 0, 0.98651093, 0, 1.1805885, 0, -0.98651093, 0, 0.1636964, -21.769009, 0, 23.449894)
+
+[node name="pine_model" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1826458195 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.562355, -1.9558529, 19.96024)
+
+[node name="pine_model2" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1465869237 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424043, 0, 0.5388457, 0, 1, 0, -0.5388457, 0, 0.8424043, -9.298565, -1.9558529, 14.471373)
+
+[node name="pine_model3" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1400066666 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148431, 0, 1, 0, 0.6148431, 0, -0.7886494, -8.47131, -1.9558529, 26.517727)
+
+[node name="pine_model4" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1600058742 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -6.1391625, 0.078104004, 22.333359)
+
+[node name="pine_model5" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1117106332 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -5.4475183, 0.078104004, 17.092194)
+
+[node name="pine_model6" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1403971076 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.71784, 0.078104004, 2.9645576)
+
+[node name="pine_model7" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=2127950184 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -12.454052, 0.078104004, -2.5243073)
+
+[node name="pine_model8" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=28247992 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148431, 0, 1, 0, 0.6148431, 0, -0.7886494, -11.626793, -1.9558529, 9.522045)
+
+[node name="pine_model9" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1607781431 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093096, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093096, -9.294645, 0.078104004, 5.337677)
+
+[node name="pine_model10" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1009613231 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -8.603001, 0.078104004, 0.09651184)
+
+[node name="pine_model11" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=2054251377 instance=ExtResource("19_4qaua")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.238559, 0.078104004, 5.2049627)
+
+[node name="pine_model12" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=559226355 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8424044, 0, 0.53884584, 0, 1, 0, -0.53884584, 0, 0.8424044, -5.9747705, 0.078104004, -0.28390217)
+
+[node name="pine_model13" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1044481158 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7886494, 0, -0.6148432, 0, 1, 0, 0.6148432, 0, -0.7886494, -5.1475105, 0.078104004, 11.76245)
+
+[node name="pine_model14" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1961806471 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.69093084, 0, -0.7229207, 0, 1, 0, 0.7229207, 0, 0.69093084, -2.815363, -1.9558529, 7.578081)
+
+[node name="pine_model16" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=2002778875 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.89945227, 0, 1.4901161e-08, 0, 1, 0, 0, 0, 0.8908327, -6.7973175, 3.7106104, 21.034458)
+
+[node name="pine_model17" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=357508392 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.8155691, 0, 0.46235985, 0, 1, 0, -0.5216805, 0, 0.7228302, -5.6049576, 3.7106104, 16.205704)
+
+[node name="pine_model18" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=322334877 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.77383906, 0, -0.5267103, 0, 1, 0, 0.6032966, 0, -0.675603, -4.92441, 3.7106104, 26.780304)
+
+[node name="pine_model21" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1965056738 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.7738392, 0, -0.5267104, 0, 1, 0, 0.6032967, 0, -0.675603, -4.381197, 3.4295824, 30.053978)
+
+[node name="pine_model19" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=721363781 instance=ExtResource("19_4qaua")]
+transform = Transform3D(-0.77383906, 0, -0.5267103, 0, 1, 0, 0.6032966, 0, -0.675603, -7.70533, 3.7106104, 11.873765)
+
+[node name="pine_model20" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1882561141 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.6499283, 0, -0.6266471, 0, 1, 0, 0.6800197, 0, 0.5989173, 0.37589836, 3.7106104, 10.110134)
+
+[node name="pine_model15" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1964667173 instance=ExtResource("19_4qaua")]
+transform = Transform3D(0.979064, 0, -0.20355257, 0, 1, 0, 0.20355257, 0, 0.979064, -2.1237192, 0.078104004, 2.336917)
+
+[node name="grass_model5" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1241470601 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 12.55819, -0.024215432, 30.345097)
+
+[node name="grass_model" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1960334186 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 14.117798, -0.024215432, 39.90736)
+
+[node name="grass_model2" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1093430234 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 14.148526, -0.024215432, 40.013107)
+
+[node name="grass_model3" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=873359424 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 12.996509, -0.024215432, 39.614628)
+
+[node name="grass_model4" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1849948313 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 15.29574, -0.024215432, 39.218964)
+
+[node name="grass_model6" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=920070414 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 15.470009, -0.024215432, 39.128464)
+
+[node name="grass_model7" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1201258452 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 15.438672, -0.024214955, 36.049652)
+
+[node name="grass_model8" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1992892024 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 15.770773, -0.024215432, 36.805984)
+
+[node name="grass_model9" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=191167614 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 14.54622, -0.024215432, 36.79103)
+
+[node name="grass_model10" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1176890139 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 20.0373, -0.024214955, 38.055843)
+
+[node name="grass_model11" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=489505002 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 19.09103, -0.024215909, 37.933037)
+
+[node name="grass_model12" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1795598217 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 19.615273, -0.024215432, 37.11455)
+
+[node name="grass_model13" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1417865028 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 20.274643, -0.024214955, 35.41044)
+
+[node name="grass_model14" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=873337221 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 20.599781, -0.024214955, 35.56595)
+
+[node name="grass_model15" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=2008212900 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 15.318556, -0.024214955, 32.635956)
+
+[node name="grass_model16" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=677936212 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 14.859308, -0.024215432, 32.143066)
+
+[node name="grass_model17" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=113251922 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 21.942959, -0.024215432, 17.723759)
+
+[node name="grass_model18" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1655701683 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 21.815928, -0.024215432, 18.082142)
+
+[node name="grass_model19" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=584608006 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 21.321373, -0.024215432, 18.094954)
+
+[node name="grass_model20" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=989899963 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 19.641258, -0.024215432, 20.241062)
+
+[node name="grass_model21" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1248531430 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 19.882896, -0.024215432, 19.767986)
+
+[node name="grass_model22" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1345012667 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 21.511246, -0.024215432, 16.190723)
+
+[node name="grass_model23" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=388831464 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 23.76196, -0.024215432, 18.614408)
+
+[node name="grass_model24" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=2011318557 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 23.612898, -0.024215432, 18.972635)
+
+[node name="grass_model25" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=2132347794 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 23.93723, -0.024215432, 18.81071)
+
+[node name="grass_model26" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1304603383 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 23.289576, -0.024215432, 19.65881)
+
+[node name="grass_model27" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1351865876 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 17.839806, -0.024215432, 15.364952)
+
+[node name="grass_model28" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=484283752 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 17.452263, -0.024215432, 12.613548)
+
+[node name="grass_model29" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=812518027 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 17.667809, -0.024215432, 12.057354)
+
+[node name="grass_model30" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=118496486 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 17.292408, -0.024215432, 11.633115)
+
+[node name="grass_model31" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1956352466 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 18.416222, -0.024215432, 21.002686)
+
+[node name="grass_model32" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=498713056 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 18.089066, -0.024215432, 21.685701)
+
+[node name="grass_model33" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=465851299 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 18.045414, -0.024215551, 21.173117)
+
+[node name="grass_model34" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1134681940 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 12.988508, -0.024215432, 22.311817)
+
+[node name="grass_model35" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=297547389 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 11.294404, -0.024215432, 22.268894)
+
+[node name="grass_model36" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=636676191 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 11.537805, -0.024215432, 22.370304)
+
+[node name="grass_model37" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1245409530 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 11.569706, -0.024215432, 21.86163)
+
+[node name="grass_model38" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=1469109621 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 11.147275, -0.024215432, 22.6423)
+
+[node name="grass_model39" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=961023758 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 11.705543, -0.024215432, 22.874226)
+
+[node name="grass_model40" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=347065774 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 13.338189, -0.024215432, 22.327078)
+
+[node name="grass_model41" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=292099958 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 11.26476, -0.024215313, 19.388937)
+
+[node name="grass_model42" parent="SubViewportContainer/SubViewport/forest/forest10" unique_id=2068009180 instance=ExtResource("11_f167l")]
+transform = Transform3D(0.16369633, 0, -0.9865106, 0, 1, 0, 0.9865106, 0, 0.16369633, 10.846749, -0.024215193, 19.333187)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="SubViewportContainer" unique_id=61267903]
+
+[node name="LabelInteraction" type="Label" parent="SubViewportContainer/CanvasLayer" unique_id=733241432 groups=["label_interaction"]]
+texture_filter = 1
+anchors_preset = -1
+offset_left = 768.0
+offset_top = 496.0
+offset_right = 769.0
+offset_bottom = 524.0
+scale = Vector2(1.1730337, 2.4106452)
+theme_override_colors/font_color = Color(2.2192316, 2.2192316, 2.2192316, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+structured_text_bidi_override_options = [null]
+metadata/_edit_use_anchors_ = true
+
+[node name="ground_grass" parent="SubViewportContainer" unique_id=851625259 instance=ExtResource("29_b0em2")]
+transform = Transform3D(7.0000005, 1.8626358e-09, -3.46452e-07, 7.8913536e-07, 0.7305226, 2.9096975, 2.0314751e-07, -2.9096975, 0.7305231, -3.514, 0.15546656, 30.997128)
+
+[node name="ground_grass2" parent="SubViewportContainer" unique_id=1550949697 instance=ExtResource("29_b0em2")]
+transform = Transform3D(7.0000005, 1.8626358e-09, -3.46452e-07, 7.8913536e-07, 0.7305226, 2.9096975, 2.0314751e-07, -2.9096975, 0.7305231, 24.276796, 0.15546656, 30.997128)
+
+[node name="ground_grass3" parent="SubViewportContainer" unique_id=497991523 instance=ExtResource("29_b0em2")]
+transform = Transform3D(-9.2406225e-08, -2.9096973, 0.73052317, 7.0994196e-07, 0.73052263, 2.9096973, -7.0000005, 6.9252735e-08, 2.0456334e-07, 35.46885, 0.40597534, 20.74881)
+
+[node name="ground_grass4" parent="SubViewportContainer" unique_id=2126034768 instance=ExtResource("29_b0em2")]
+transform = Transform3D(-9.2406225e-08, -2.9096973, 0.73052317, 7.0994196e-07, 0.73052263, 2.9096973, -7.0000005, 6.9252735e-08, 2.0456334e-07, 35.46885, 0.40597534, -7.096779)
+
+[node name="ground_grass5" parent="SubViewportContainer" unique_id=750105319 instance=ExtResource("29_b0em2")]
+transform = Transform3D(-7, 1.4036809e-07, 6.2674644e-08, 6.307486e-07, 0.7305225, 2.9096973, 3.8795991e-07, 2.909697, -0.7305232, 25.789097, 0.55014324, -19.31623)
+
+[node name="ground_grass6" parent="SubViewportContainer" unique_id=16391549 instance=ExtResource("29_b0em2")]
+transform = Transform3D(-7, 1.4036809e-07, 6.2674644e-08, 6.307486e-07, 0.7305225, 2.9096973, 3.8795991e-07, 2.909697, -0.7305232, -2.186635, 0.55014324, -19.31623)
+
+[node name="ground_grass10" parent="SubViewportContainer" unique_id=537376613 instance=ExtResource("29_b0em2")]
+transform = Transform3D(-7, 1.4036809e-07, 6.2674644e-08, 6.307486e-07, 0.7305225, 2.9096973, 3.8795991e-07, 2.909697, -0.7305232, -9.197022, 3.9484744, -19.31623)
+
+[node name="ground_grass7" parent="SubViewportContainer" unique_id=657020514 instance=ExtResource("29_b0em2")]
+transform = Transform3D(6.9393957e-07, 2.9096968, -0.7305232, 6.3074856e-07, 0.7305226, 2.9096973, 7, -2.5666935e-07, 1.26154305e-08, -21.335003, 0.55014324, -15.989633)
+
+[node name="ground_grass8" parent="SubViewportContainer" unique_id=243897774 instance=ExtResource("29_b0em2")]
+transform = Transform3D(6.9393957e-07, 2.9096968, -0.7305232, 6.3074856e-07, 0.7305226, 2.9096973, 7, -2.5666935e-07, 1.26154305e-08, -21.335003, 0.55014324, 11.986098)
+
+[node name="ground_grass9" parent="SubViewportContainer" unique_id=365673336 instance=ExtResource("29_b0em2")]
+transform = Transform3D(6.9393957e-07, 2.9096968, -0.7305232, 6.3074856e-07, 0.7305226, 2.9096973, 7, -2.5666935e-07, 1.26154305e-08, -21.335003, -0.9065008, 26.253235)
+
+[node name="boulder_model" parent="SubViewportContainer" unique_id=1573006966 instance=ExtResource("9_4eel4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.654355, -0.049357638, 14.621664)
+
+[node name="boulder_model2" parent="SubViewportContainer" unique_id=182788564 instance=ExtResource("9_4eel4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3004189, -0.049357638, 10.763067)
+
+[node name="bush_model" parent="SubViewportContainer" unique_id=2115743629 instance=ExtResource("10_4by5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.614327, 0.28377074, 15.260779)
+
+[node name="bush_model2" parent="SubViewportContainer" unique_id=1424213431 instance=ExtResource("10_4by5m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7351093, 0.28377074, 17.52959)
+
+[node name="boulder_model3" parent="SubViewportContainer" unique_id=79296341 instance=ExtResource("9_4eel4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9007626, -0.049357638, 16.933037)
+
+[node name="grass_model" parent="SubViewportContainer" unique_id=342987836 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.356644, -0.024215432, 9.514352)
+
+[node name="grass_model2" parent="SubViewportContainer" unique_id=306532134 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.555228, -0.024215432, 5.2886944)
+
+[node name="grass_model3" parent="SubViewportContainer" unique_id=2134204397 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.351109, -0.024215432, 6.4761014)
+
+[node name="grass_model4" parent="SubViewportContainer" unique_id=514149928 instance=ExtResource("11_f167l")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.238304, -0.024215432, 8.880909)
+
+[node name="log_model" parent="SubViewportContainer" unique_id=1348913507 instance=ExtResource("25_slf6h")]
+transform = Transform3D(0.55457664, 0, -0.83213264, 0, 1, 0, 0.83213264, 0, 0.55457664, 20.487196, -0.013255753, -0.7538147)
+
+[node name="trashcan_bake" parent="SubViewportContainer" unique_id=1085206116 instance=ExtResource("32_iki4n")]
+transform = Transform3D(1.4625895, 0, 0.33291447, 0, 1.5, 0, -0.33291447, 0, 1.4625895, 1.7667658, 0.44313943, 1.198464)
+
+[node name="trashBag22" parent="SubViewportContainer" unique_id=90374373 instance=ExtResource("33_ro4o2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3000119, -0.009465665, 0.6475016)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SubViewportContainer/trashBag22" unique_id=114040942]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/trashBag22/StaticBody3D" unique_id=1856426194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4644029, 0.84325457, -0.22351456)
+shape = SubResource("BoxShape3D_hub0e")
+
+[node name="Area3D" type="Area3D" parent="SubViewportContainer/trashBag22/StaticBody3D" unique_id=1931028861]
+script = ExtResource("33_b0em2")
+identifiant_attendu = "trash"
+etape = "poubelles_sorties"
+message_ok = "Thrash have been taking out"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SubViewportContainer/trashBag22/StaticBody3D/Area3D" unique_id=1655324099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29101563, 0.1706543, -0.2524414)
+shape = SubResource("BoxShape3D_3c4aj")
+debug_color = Color(0, 0.5950001, 0.7, 1)
+
+[node name="PickupFlashlight" parent="." unique_id=573548160 instance=ExtResource("32_j2oku")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.989223, 0.39654434, 5.1179895)
+identifiant = "flashlight"
+type_objet = "lampe"
+scene_visuel = ExtResource("33_iki4n")
+decalage_main = Vector3(0.35, -0.284, -0.37)
+
+[node name="PickupVelo" parent="." unique_id=1079243587 instance=ExtResource("32_j2oku")]
+transform = Transform3D(0.85510033, 0, 0.5184624, 0, 1, 0, -0.5184624, 0, 0.85510033, 8.374189, 0.52529585, -0.93410647)
+identifiant = "velo"
+nom_affiche = ""
+type_objet = "velo"
+main = "deux"
+scene_visuel = ExtResource("36_b0em2")
+echelle_main = 3.5
+decalage_main = Vector3(0, -3, 0)
+
+[editable path="SubViewportContainer/SubViewport/Player"]

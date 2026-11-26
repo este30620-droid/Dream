@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dct6vktihyxmj"]
+
+[ext_resource type="PackedScene" uid="uid://cvavfhgahn10t" path="res://Other/low_poly_psx_street_lamp.glb" id="1_hbpct"]
+
+[node name="Sketchfab_Scene" unique_id=173580067 instance=ExtResource("1_hbpct")]
+
+[node name="AreaLight3D" type="AreaLight3D" parent="." index="1" unique_id=804538056]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 3.033969, 16.22382, 0)
+light_color = Color(1, 1, 0, 1)
+light_energy = 16.0
+light_size = 1.0
+light_bake_mode = 0
+shadow_enabled = true
+area_size = Vector2(1.9092269, 1.8037558)

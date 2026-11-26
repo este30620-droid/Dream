@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://i2pf5d623ba2"]
+
+[ext_resource type="PackedScene" uid="uid://cm61bv3uak60b" path="res://Forest/models/fence_model.glb" id="1_ru32c"]
+[ext_resource type="Texture2D" uid="uid://lugycrh4kdkq" path="res://Forest/atlas.png" id="2_xhh6a"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_loysu"]
+albedo_texture = ExtResource("2_xhh6a")
+
+[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_pio51"]
+points = PackedVector3Array(1.3067812, 1.15, -0.018546782, 1.2499164, 1.15, -0.060009323, 1.2850932, 1.15, 0.04853701, 1.3498927, 0.8999021, 0.044991925, 1.3488349, 0.9427271, 0.013904318, 1.3493637, 0.9263313, -0.036408525, 1.2499164, -0.1, -0.07, -1.2500222, 1.15, -0.060009323, 1.290912, -0.1, 0.056631185, -1.2854635, 1.15, 0.04853701, 1.3509508, 0.8570771, 0.013904318, 1.3498927, 0.44987276, 0.044991925, 1.3504218, 0.873473, -0.036408525, 1.3504218, 0.42344365, -0.036408525, 1.3163029, -0.1, -0.021633234, -1.2500222, -0.1, -0.07, -1.3494695, 0.92926776, -0.040461812, -1.3071514, 1.15, -0.018546782, -1.2912822, -0.1, 0.056631185, -1.349205, 0.94749904, 0.015441343, -1.350263, 0.8999021, 0.049987264, 1.3509508, 0.40717015, 0.013904318, -1.316673, -0.1, -0.021633234, -1.3507919, 0.42050704, -0.040461812, -1.3507919, 0.8705364, -0.040461812, -1.350263, 0.44987276, 0.049987264, -1.3510565, 0.85242754, 0.015441343, -1.3510565, 0.4023982, 0.015441343)
+
+[node name="fence_model" unique_id=53892437 instance=ExtResource("1_ru32c")]
+
+[node name="fence" parent="." index="0" unique_id=1695357827]
+material_override = SubResource("StandardMaterial3D_loysu")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="fence" index="0" unique_id=1071730927]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="fence/StaticBody3D" index="0" unique_id=1054475441]
+shape = SubResource("ConvexPolygonShape3D_pio51")
